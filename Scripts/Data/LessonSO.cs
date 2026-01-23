@@ -9,10 +9,6 @@ using UnityEngine;
 /// - <see cref="LessonId"/> should be a stable identifier (used for saves, progress tracking, or lookups).
 /// - <see cref="Order"/> controls sequencing relative to other lessons.
 /// - <see cref="LectureChunks"/> are consumed in order by the tutor/lecture system.
-/// 
-/// Notes:
-/// - This object is data-only by design. No logic should live here.
-/// - Treat <see cref="LessonId"/> as immutable once shipped to avoid breaking saves.
 /// </summary>
 [CreateAssetMenu(fileName = "NewLesson", menuName = "Game Data/Lesson")]
 public sealed class LessonSO : ScriptableObject

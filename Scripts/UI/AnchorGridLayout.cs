@@ -9,13 +9,6 @@ using UnityEngine;
 /// - Computes a grid based on <see cref="_columns"/> and child count (rows are auto-calculated).
 /// - Assigns each child a unique anchor rectangle (anchorMin/anchorMax) within 0..1 space.
 /// - Clears offsets (offsetMin/offsetMax) so anchors fully control position/size.
-/// 
-/// What it does NOT do:
-/// - It does not respect existing child anchors/pivots/offsets (it overwrites them).
-/// - It does not perform fancy layout rules (stretching rules, preferred sizes, etc.).
-/// 
-/// Intended use:
-/// - Simple editor-time or runtime grid layout without Unity's LayoutGroup components.
 /// </summary>
 [ExecuteAlways]
 [DisallowMultipleComponent]

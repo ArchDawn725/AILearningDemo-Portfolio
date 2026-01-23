@@ -64,7 +64,6 @@ public sealed class NarrativeGrader
                 new[] { scenario.sendingFacility?.ems_agency ?? string.Empty, "ems" }),
 
             // 6) From (scene location or sending facility)
-            // NOTE: Your previous code used the same value in both branches.
             CheckContains(text, "From",
                 GetExpectedFrom(scenario),
                 new[] { GetExpectedFrom(scenario) }),
@@ -290,8 +289,6 @@ public sealed class NarrativeGrader
 
     private static string GetExpectedFrom(ScenarioParams scenario)
     {
-        // You currently use sendingFacility either way.
-        // If you later add a scene location field, swap this.
         return scenario.sendingFacility?.name ?? string.Empty;
     }
 
@@ -324,7 +321,6 @@ public sealed class NarrativeGrader
         return string.Join(" ", parts);
     }
 
-    // Replace with your actual MOI formatter / enum mapping
     public static string FormatMOI(Mechanism moi)
     {
         return moi switch

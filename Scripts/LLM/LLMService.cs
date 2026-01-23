@@ -15,12 +15,6 @@ using UnityEngine;
 /// - Send user input + context to the model and receive an assistant reply.
 /// - Parse assistant replies that may be raw text or JSON-wrapped via <see cref="Response"/>.
 /// - Detect special embedded tags in the assistant reply (e.g., TREC number received / handoff complete).
-/// 
-/// Notes:
-/// - This script is a MonoBehaviour but performs async work. Unity does not surface exceptions from async void
-///   reliably; therefore, public entry points should avoid async void where possible.
-/// - We still expose <see cref="RequestReplyAsync"/> for safe usage, and keep <see cref="NewReply"/> as a
-///   backwards-compatible wrapper for UI button events.
 /// </summary>
 public sealed class LLMService : MonoBehaviour
 {
@@ -33,11 +27,7 @@ public sealed class LLMService : MonoBehaviour
 
     private readonly OpenAIApi _openAi = new OpenAIApi();
 
-    // Public history is useful, but a mutable public field is easy to misuse.
-    // Keep it private + expose a read-only view for safety.
-    [SerializeField, Tooltip("Optional: visible in inspector for debugging, but should be treated as read-only at runtime.")]
     private List<ChatMessage> _messages = new List<ChatMessage>();
-    public List<ChatMessage> messages => _messages;
 
     public IReadOnlyList<ChatMessage> Messages => _messages;
 
@@ -260,7 +250,7 @@ public sealed class LLMService : MonoBehaviour
         {
             Model = GetModel(ModelID.base_model),
             Messages = bootstrapMessages,
-            Temperature = 0.8f // Higher is fine: it's just names/phone.
+            Temperature = 0.8f // Higher value for names/phone.
         });
 
         if (resp.Choices == null || resp.Choices.Count == 0)

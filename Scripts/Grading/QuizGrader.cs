@@ -40,15 +40,13 @@ public sealed class QuizGrader
             normalized_answer = givenNormalized,
             normalized_correct_answer = expectedNormalized,
 
-            // Keep correct_answer as the "pretty" expected answer for display.
-            // For destination, ideally this would be a canonical ID, but for now we display a prettified string.
             correct_answer = Pretty(quizType, expectedNormalized),
 
             feedback_short = correct
                 ? "Correct."
                 : $"Incorrect. Correct answer: {Pretty(quizType, expectedNormalized)}.",
 
-            feedback_long = string.Empty // optionally filled later by LLMFeedbackWriter
+            feedback_long = string.Empty // filled later by LLMFeedbackWriter
         });
     }
 
@@ -86,7 +84,6 @@ public sealed class QuizGrader
             normalized_correct_answer = $"DEST={expDest}|PRIO={expPrio}|SPEC={expSpec}",
 
             // correct_answer here is presented in a user-friendly way.
-            // If you later store DEST as an ID, you can swap Pretty() to map ID -> display name.
             correct_answer = $"DEST={expDest}, PRIO={expPrio}, SPEC={Pretty("specialty", expSpec)}",
 
             feedback_short = correct
@@ -261,7 +258,7 @@ public sealed class GradingResult
     public string normalized_answer = "";
     public string normalized_correct_answer = "";
 
-    // Human-facing expected answer (may be the normalized value if no better form is available)
+    // Human-facing expected answer
     public string correct_answer = "";
 
     // Feedback (short always present; long optionally filled by LLM)

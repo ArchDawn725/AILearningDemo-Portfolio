@@ -56,7 +56,6 @@ public class QuizManager : MonoBehaviour
 
     private static Difficulty GetUnlockedDifficulty(QuizType quizType)
     {
-        // Professional rule: one consistent “unlock ladder” that’s hard to mis-edit.
         // If Easy passed -> Medium, if Medium passed -> Hard, else remain at current.
         string easyKey = $"{quizType}_Easy";
         string mediumKey = $"{quizType}_Medium";
@@ -102,8 +101,6 @@ public class QuizManager : MonoBehaviour
 
         state = QuizState.Answering;
 
-        // NOTE: Clear() removes previous Q/A history. If that’s intentional (one-question-per-screen),
-        // keep it. If not, remove this so trainees can review their earlier answers.
         chatController.Clear();
 
         string questionText = await BuildQuestionAsync(type);
@@ -130,8 +127,6 @@ public class QuizManager : MonoBehaviour
 
         GradingResult result = await gradesManager.GradeQuestion(type);
 
-        // feedback_short is usually enough even when incorrect;
-        // feedback_long can be displayed as “More details” later, but we’ll honor your current behavior.
         string feedback = result.is_correct ? result.feedback_short : (string.IsNullOrWhiteSpace(result.feedback_long) ? result.feedback_short : result.feedback_long);
 
         chatController.AppendStringMessage(
@@ -209,9 +204,6 @@ public class QuizManager : MonoBehaviour
         ScenarioParams scenario = await contentProvider.GenerateInterfacilityScenario(difficulty, type);
         gradesManager.currentScenario = scenario;
 
-        // IMPORTANT: Your Scenario grader expects an answer like:
-        // DEST=<...>|PRIO=<...>|SPEC=<...>
-        // If you want the trainee to succeed, you should explicitly tell them the format.
         return
             "Answer using this format exactly:\n" +
             "DEST=<hospital name>|PRIO=<P1/P2/P3>|SPEC=<specialty>\n\n" +

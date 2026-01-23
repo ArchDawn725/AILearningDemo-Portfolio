@@ -38,7 +38,7 @@ public static class ScenarioBuilder
         // Call type vs arrival mode are different concepts. Keep them separate.
         string callType = interfacility ? "INTERFACILITY_TRANSFER" : "SCENE_CALL";
 
-        // If interfacility, you used callBool previously as "ambulance vs POV" (not ideal naming).
+        // If interfacility, you used callBool previously as "ambulance vs POV"
         string arrivalMode = interfacility
             ? (scenario.arrivedByAmbulance ? "AMBULANCE" : "PERSONAL_VEHICLE")
             : "N/A";
@@ -132,7 +132,7 @@ public static class ScenarioBuilder
     /// 
     /// NOTE:
     /// sendingFacility/receivingFacility are left null here.
-    /// Your RagContentProvider fills those in later.
+    /// The RagContentProvider fills those in later.
     /// </summary>
     public static ScenarioParams CreateScenario(
         List<InjurySO> injurySOs,

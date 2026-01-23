@@ -58,8 +58,6 @@ public static class QuizSaveManager
         {
             File.WriteAllText(tmpPath, json);
 
-            // File.Replace is ideal but not always available/consistent across Unity/IL2CPP targets.
-            // This pattern is still safer than writing directly to the main file.
             File.Copy(tmpPath, path, overwrite: true);
         }
         finally
@@ -224,10 +222,6 @@ public static class QuizSaveManager
         // Keep total_questions in sync if not explicitly set
         if (save.total_questions <= 0)
             save.total_questions = (save.attempts != null) ? save.attempts.Count : 0;
-
-        // Logging here can be noisy because LoadAllSaves calls RecalculateStats repeatedly.
-        // Keep it commented unless debugging.
-        // Debug.Log($"[QuizSaveManager] Recalculated {save.save_id}: {save.total_score}/{save.max_score} ({save.percent:F1}%), Passed={save.passed}");
     }
 
     public static void DeleteAllSaves()
@@ -297,7 +291,6 @@ public class QuizSave
     public string quiz_id;          // session id (GUID)
     public string trainee_id;       // optional ("" if single-user)
     public string quiz_type;        // e.g. "Priority_Easy"
-    public string difficulty;       // currently duplicated; consider removing later
 
     public string started_at_utc;   // ISO 8601
     public string finished_at_utc;  // ISO 8601 ("" if in progress)

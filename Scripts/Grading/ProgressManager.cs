@@ -15,7 +15,6 @@ public sealed class ProgressManager : MonoBehaviour
 {
     private const float NotCompletedScore = -1f;
 
-    // Keeping these keys centralized prevents typos from silently breaking the UI.
     private static readonly string[] ModuleOrder =
     {
         "Specialty_Easy","Specialty_Medium","Specialty_Hard",
@@ -84,8 +83,6 @@ public sealed class ProgressManager : MonoBehaviour
     /// <summary>
     /// Simple placeholder recommendation:
     /// returns the first module key that has no recorded score yet.
-    /// 
-    /// If you want a "weakest area first" recommender later, this is the method to replace.
     /// </summary>
     private static string GetNextRecommendedModule(Dictionary<string, float?> scores)
     {

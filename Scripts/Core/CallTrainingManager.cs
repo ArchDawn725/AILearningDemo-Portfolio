@@ -31,7 +31,6 @@ public class CallTrainingManager : MonoBehaviour
 
     private void Awake()
     {
-        // Prefer Awake for references, so you fail early before first use.
         chatController = transform.parent.GetComponent<ChatController>();
         llm = transform.parent.GetComponent<LLMService>();
         contentProvider = transform.parent.GetComponent<RagContentProvider>();
@@ -55,8 +54,6 @@ public class CallTrainingManager : MonoBehaviour
 
     private static Difficulty GetDifficulty(MockType mockType)
     {
-        // In a training product, difficulty gates should be uniform and readable.
-        // This method intentionally avoids nesting where possible.
         switch (mockType)
         {
             case MockType.DataCollection:
@@ -83,12 +80,9 @@ public class CallTrainingManager : MonoBehaviour
     {
         if (state == State.None || chatController == null) return;
 
-        // Capture the user's raw input BEFORE anything clears or disables the UI.
         string userText = chatController.UserInput;
 
         // Echo the trainee message in UI.
-        // NOTE: AppendTextField reads inputField.text directly; we already captured UserInput above
-        // so we don't depend on that later.
         chatController.AppendTextField();
 
         switch (state)
@@ -126,7 +120,6 @@ public class CallTrainingManager : MonoBehaviour
                 break;
 
             case MockType.Interfacility:
-                // IMPORTANT: Interfacility should use the interfacility generator.
                 currentScenario = await contentProvider.GenerateInterfacilityScenario(difficulty, QuizType.None);
                 messages = BuildInitialHospitalCallMessages(currentScenario);
                 break;
@@ -177,7 +170,7 @@ public class CallTrainingManager : MonoBehaviour
             return;
         }
 
-        // Grade the narrative the trainee typed (captured before UI disable).
+        // Grade the narrative the trainee typed
         NarrativeGradingResult result;
 
         switch (type)
@@ -338,8 +331,6 @@ public class CallTrainingManager : MonoBehaviour
     private void QuickSave(NarrativeGradingResult result, string narrativeText)
     {
         // This is intentionally a minimal "save a completion record" method.
-        // If your QuizSave schema supports attempts + grader details, you should populate it here.
-        // For now we at least log completion and store overall score in a predictable way.
         QuizSaveManager.SaveQuizAttempt(new QuizSave
         {
             save_id = Guid.NewGuid().ToString(),
@@ -351,8 +342,6 @@ public class CallTrainingManager : MonoBehaviour
             finished_at_utc = DateTime.UtcNow.ToString("o"),
             total_questions = 1,
             is_completed = true
-
-            // TODO (next pass): attach narrativeText + result fields into attempts/grading if your schema supports it.
         });
     }
 }

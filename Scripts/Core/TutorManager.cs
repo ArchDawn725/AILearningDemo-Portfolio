@@ -42,7 +42,7 @@ public class TutorManager : MonoBehaviour
         // Chunk-by-chunk teaching
         Lecture,
 
-        // Not implemented yet (reserved for later)
+        // Not implemented yet
         Check,
         Advance
     }
@@ -262,8 +262,6 @@ public class TutorManager : MonoBehaviour
             }
         };
     }
-
-    // --- Optional API hooks (kept, but cleaned) ---
 
     public void StartLesson(string lessonId)
     {

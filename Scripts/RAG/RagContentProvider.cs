@@ -211,12 +211,6 @@ public sealed class RagContentProvider : MonoBehaviour
 
     /// <summary>
     /// Returns hospitals that list the requested specialty capability.
-    ///
-    /// IMPORTANT:
-    /// This assumes HospitalRecord.capabilities contains tokens that match Specialty enum names.
-    /// Example: "hand_surgery" or "HAND_SURGERY" depending on your backend.
-    ///
-    /// If your backend stores "HAND" while the enum is "hand_surgery", you must map between them.
     /// </summary>
     public List<HospitalRecord> HospitalsWithCapability(Specialty specialty)
     {
@@ -349,7 +343,6 @@ public class HospitalListResponse
 
 /// <summary>
 /// Specialty capability tokens used for hospital matching.
-/// NOTE: These must match whatever your backend stores in HospitalRecord.capabilities.
 /// </summary>
 public enum Specialty
 {

@@ -9,10 +9,6 @@ using UnityEngine.UI;
 /// - Reads user input from an <see cref="InputField"/>
 /// - Instantiates a "sent" or "received" prefab under a <see cref="ScrollRect"/> content transform
 /// - Grows the content height and keeps the scroll pinned to bottom
-///
-/// Assumptions about prefab structure:
-/// - The message Text component is located at: item.GetChild(0).GetChild(0).GetComponent<Text>()
-///   If that hierarchy changes, update <see cref="TrySetMessageText"/> to match.
 /// </summary>
 public sealed class ChatController : MonoBehaviour
 {
@@ -176,12 +172,9 @@ public sealed class ChatController : MonoBehaviour
 
     /// <summary>
     /// Finds and sets the Text component inside the instantiated message item.
-    /// Current prefab path assumption: item -> child(0) -> child(0) -> Text
-    /// If you change your prefab, update this method rather than touching layout logic.
     /// </summary>
     private static bool TrySetMessageText(RectTransform item, string message)
     {
-        // Keep your current hierarchy assumption, but make it safe.
         if (item.childCount <= 0) return false;
 
         Transform a = item.GetChild(0);

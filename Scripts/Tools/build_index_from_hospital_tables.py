@@ -155,7 +155,6 @@ def hospital_to_text(
     lines.append(f"Hospital ID: {hid}")
     lines.append(f"Name: {name}")
 
-    # NEW: human anchors (helps retrieval + auditing)
     if city:
         lines.append(f"City: {city}")
     if ems_agency:
@@ -268,7 +267,6 @@ def main():
             if not hid:
                 continue
 
-            # NEW FIELDS (from hospital JSON)
             city = str(h.get("city", "")).strip()
             ems_agency = str(h.get("ems_agency") or "").strip()
 
@@ -288,7 +286,6 @@ def main():
                 "hospital_id": hid,
                 "name": str(h.get("name", "")).strip(),
 
-                # NEW: metadata fields for endpoint
                 "city": city,
                 "ems_agency": ems_agency,
 

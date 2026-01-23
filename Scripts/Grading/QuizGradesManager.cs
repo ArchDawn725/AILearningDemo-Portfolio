@@ -52,7 +52,6 @@ public class QuizGradesManager : MonoBehaviour
             quiz_id = currentQuizId,
             trainee_id = "",
             quiz_type = $"{type}_{difficulty}",
-            difficulty = "placeholder", // keep until you formalize difficulty on save
             started_at_utc = DateTime.UtcNow.ToString("o"),
             finished_at_utc = "",
             total_questions = 10,
@@ -84,7 +83,6 @@ public class QuizGradesManager : MonoBehaviour
                 break;
 
             case QuizType.Priority:
-                // Clamp so we never produce invalid tokens (scenario generation can decrement priority)
                 int p = Mathf.Clamp(currentScenario.priority, 1, 3);
                 correctAnswer = $"P{p}";
                 break;
@@ -176,7 +174,6 @@ public class QuizGradesManager : MonoBehaviour
     /// Appends an attempt to the current quiz save and writes it to disk.
     /// 
     /// Note:
-    /// - This method is intentionally synchronous (no awaits). If you later switch to async file I/O, convert it then.
     /// - SpecialtyTested must be reliable. In some question paths currentScenario.specialty might not be set, so we
     ///   derive it from injury when available.
     /// </summary>

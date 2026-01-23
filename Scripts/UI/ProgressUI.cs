@@ -7,7 +7,6 @@ using UnityEngine.UI;
 /// <summary>
 /// Displays trainee progress metrics and pass/fail/incomplete status icons.
 /// 
-/// Assumptions:
 /// - A score of -1 means "Not completed / N/A".
 /// - Passing threshold is <see cref="_passThreshold"/>.
 /// - <see cref="_statusSprites"/> indexes:
@@ -98,7 +97,6 @@ public sealed class ProgressUI : MonoBehaviour
     [Range(0f, 100f)]
     [SerializeField] private float _passThreshold = 90f;
 
-    // These are magic values in your current design: preserve them here to keep behavior consistent.
     private const float NotCompletedScore = -1f;
     private const int TotalModules = 18;
 

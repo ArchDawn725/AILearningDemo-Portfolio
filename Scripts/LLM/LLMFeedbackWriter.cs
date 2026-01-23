@@ -60,7 +60,6 @@ public sealed class LLMFeedbackWriter
             return locked;
 
         // Apply patch safely. We mutate 'locked' because the calling code appears to treat it as the final result.
-        // If you later want immutability, clone 'locked' here and return the clone.
         if (TryApplyJsonPatch(content, locked))
             return locked;
 
@@ -83,9 +82,6 @@ public sealed class LLMFeedbackWriter
 
             if (!string.IsNullOrWhiteSpace(patch.feedback_long))
                 locked.feedback_long = patch.feedback_long.Trim();
-
-            // confidence is currently unused, but we parse it to enforce schema and allow future use.
-            // float confidence = patch.confidence;
 
             EnsureCorrectAnswerMention(locked);
             return true;
