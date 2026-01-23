@@ -147,6 +147,35 @@ LLMs generate explanations and conversational guidance
 
 # **🗂️ Key Systems & Components**
 
+## **Grading**
+
+**QuizGradesManager.cs**   *-Hybrid deterministic + LLM grading*
+
+**QuizGrader.cs**   *-Deterministic normalization & scoring logic*
+
+**NarrativeGrader.cs**   *-Structured NLP without ML dependency*
+
+**TutorSaveService.cs**   *-Persistent learning state & resume logic*
+
+## **LLM**
+
+**LLMFeedbackWriter.cs**   *-Fine-tuned feedback with locked correctness*
+
+## **Rag**
+
+**RagContentProvider.cs**   *-Unity <-> backend integration*
+
+## **Scenarios**
+
+**ScenarioBuilder.cs**   *-Complex param generation + difficulty gating*
+
+**WeightedVariableSelector.cs**   *-Adaptive training logic*
+
+## **Core**
+
+**TutorManager.cs**   *-Stateful LLM tutor orchestration*
+
+**CallTrainingManager.cs**   *-End-to-end simulation control (LLM as actor)*
 
 # **🧪 Development Notes**
 -Reliability & Safety
