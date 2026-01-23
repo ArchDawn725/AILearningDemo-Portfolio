@@ -1,0 +1,206 @@
+{
+  "region": 5,
+  "state": "OK",
+  "description": "Oklahoma Trauma Region 5",
+  "hospitals": [
+        {
+      "hospital_id": "ok_region5_alliancehealth_durant",
+      "name": "AllianceHealth Durant",
+      "city": "Durant",
+      "ems_agency": "AllianceHealth",
+      "trauma_level": 3,
+      "trauma_rotation": null,
+      "location": { "lat": 34.00756770460056,  "lon": -96.39425133450888 },
+      "capabilities": [
+        "er_24_7",
+        "general_surgery",
+        "orthopedics",
+        "obstetrics"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+            {
+      "hospital_id": "ok_region5_atoka_county_med",
+      "name": "Atoka County Medical Center",
+      "city": "Atoka",
+      "ems_agency": "Atoka County",
+      "trauma_level": 4,
+      "trauma_rotation": null,
+      "location": { "lat": 34.39277622489502,  "lon": -96.15126656201522 },
+      "capabilities": [
+        "er_24_7"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+            {
+      "hospital_id": "ok_region5_choctaw_memorial",
+      "name": "Choctaw Memorial Hospital",
+      "city": "Hugo",
+      "ems_agency": "Choctaw Nation",
+      "trauma_level": 4,
+      "trauma_rotation": null,
+      "location": { "lat": 34.012652512231234,  "lon": -95.4965413755273 },
+      "capabilities": [
+        "er_24_7"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+            {
+      "hospital_id": "ok_region5_choctaw_nation_health",
+      "name": "Choctaw Nation Health Care Center",
+      "city": "Hugo",
+      "ems_agency": "Choctaw Nation",
+      "trauma_level": null,
+      "trauma_rotation": null,
+      "location": { "lat": 34.756317654566466,  "lon": -95.08272488620443 },
+      "capabilities": [
+        "er_24_7"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+            {
+      "hospital_id": "ok_region5_coal_county",
+      "name": "Coal County General Hospital",
+      "city": "Coalgate",
+      "ems_agency": "Coal County",
+      "trauma_level": 4,
+      "trauma_rotation": null,
+      "location": { "lat": 34.53956031618724,  "lon": -96.22382470433624 },
+      "capabilities": [
+        "er_24_7"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+            {
+      "hospital_id": "ok_region5_creek_nation_community",
+      "name": "Creek Nation Community Hospital",
+      "city": "Okemah",
+      "ems_agency": "Creek Nation",
+      "trauma_level": 4,
+      "trauma_rotation": null,
+      "location": { "lat": 35.42301435879623,  "lon": -96.27689834661885 },
+      "capabilities": [
+        "er_24_7"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+            {
+      "hospital_id": "ok_region5_eastern_ok_med",
+      "name": "Eastern Oklahoma Medical Center",
+      "city": "Poteau",
+      "ems_agency": "Eastern",
+      "trauma_level": 4,
+      "trauma_rotation": null,
+      "location": { "lat": 35.04363667916991,  "lon": -94.61239663314596 },
+      "capabilities": [
+        "er_24_7"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+            {
+      "hospital_id": "ok_region5_holdenville_general",
+      "name": "Holdenville General Hospital",
+      "city": "Holdenville",
+      "ems_agency": "Holdenville",
+      "trauma_level": 4,
+      "trauma_rotation": null,
+      "location": { "lat": 35.089176004488735,  "lon": -96.37882590245752 },
+      "capabilities": [
+        "er_24_7"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+            {
+      "hospital_id": "ok_region5_mcalester_regional",
+      "name": "McAlester Regional Health Center",
+      "city": "McAlester",
+      "ems_agency": "McAlester",
+      "trauma_level": 3,
+      "trauma_rotation": null,
+      "location": { "lat": 34.93711870707638,  "lon": -95.75083926383753 },
+      "capabilities": [
+        "er_24_7",
+        "general_surgery",
+        "orthopedics",
+        "obstetrics"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+            {
+      "hospital_id": "ok_region5_mccurtain_memorial",
+      "name": "McCurtain Memorial Hospital",
+      "city": "Idabel",
+      "ems_agency": "McCurtain",
+      "trauma_level": 4,
+      "trauma_rotation": null,
+      "location": { "lat": 33.88272675902779,  "lon": -94.81096934484778 },
+      "capabilities": [
+        "er_24_7",
+        "general_surgery"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+            {
+      "hospital_id": "ok_region5_pushmataha_county",
+      "name": "Pushmataha County Hospital",
+      "city": "Pushmataha",
+      "ems_agency": "Pushmataha County",
+      "trauma_level": 4,
+      "trauma_rotation": null,
+      "location": { "lat": 34.23161292744071,  "lon": -95.61498330250161 },
+      "capabilities": [
+        "er_24_7"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+            {
+      "hospital_id": "ok_region5_ssm_seminole",
+      "name": "SSM Health St Anthony Shawnee, Seminole",
+      "city": "Seminole",
+      "ems_agency": "St Anthony",
+      "trauma_level": 4,
+      "trauma_rotation": null,
+      "location": { "lat": 35.245537002472645,  "lon": -96.69889059573862 },
+      "capabilities": [
+        "er_24_7"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    }
+  ]
+}

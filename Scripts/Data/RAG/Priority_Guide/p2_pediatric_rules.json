@@ -1,0 +1,529 @@
+[
+  {
+    "rule_id": "P2_PED_PTS_6_TO_8",
+    "priority": "P2",
+    "priority_rank": 2,
+    "population": "pediatric",
+    "category": "Pediatric Trauma Score (PTS)",
+    "criteria_text": "PTS Score  6-8",
+    "tags": ["vital_signs"],
+
+    "severity": "low",
+    "frequency_weight": 1,
+
+    "minimum_hospital_capability_requirement":"General Surgery",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 10, "section": "Priority Two Pediatric" }
+  },
+    {
+    "rule_id": "P2_PED_SPINE_VERTEBRAL_FX_NO_NEURO_DEFICIT",
+    "priority": "P2",
+    "priority_rank": 2,
+    "population": "pediatric",
+    "category": "Spinal",
+    "criteria_text": "Any identified spinal fracture of the vertebral column without neurological deficits",
+    "tags": ["neuro"],
+
+    "severity": "critical",
+    "frequency_weight": 3,
+
+    "minimum_hospital_capability_requirement":"Neurosurgery",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 10, "section": "Priority Two Pediatric" }
+  },
+    {
+    "rule_id": "P2_PED_THOR_ISOLATED_CHEST_TRAUMA_MILD_DYSPNEA",
+    "priority": "P2",
+    "priority_rank": 2,
+    "population": "pediatric",
+    "category": "Thoracic",
+    "criteria_text": "Isolated chest trauma – pain, mild dyspnea",
+    "tags": ["thoracic"],
+
+    "severity": "low",
+    "frequency_weight": 3,
+
+    "minimum_hospital_capability_requirement":"General Surgery",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 10, "section": "Priority Two Pediatric" }
+  },
+    {
+    "rule_id": "P2_PED_THOR_RIB_FX_PTX_HTX_NO_COMPROMISE",
+    "priority": "P2",
+    "priority_rank": 2,
+    "population": "pediatric",
+    "category": "Thoracic",
+    "criteria_text": "Rib fractures, pneumothorax, hemothorax without respiratory compromise",
+    "tags": ["thoracic", "pulmonology"],
+
+    "severity": "high",
+    "frequency_weight": 4,
+
+    "minimum_hospital_capability_requirement":"General Surgery",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 10, "section": "Priority Two Pediatric" }
+  },
+    {
+    "rule_id": "P2_PED_THOR_UNILATERAL_PULM_CONTUSION_NO_COMPROMISE",
+    "priority": "P2",
+    "priority_rank": 2,
+    "population": "pediatric",
+    "category": "Thoracic",
+    "criteria_text": "Unilateral pulmonary contusion without respiratory compromise",
+    "tags": ["thoracic", "pulmonology"],
+
+    "severity": "high",
+    "frequency_weight": 3,
+
+    "minimum_hospital_capability_requirement":"General Surgery",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 10, "section": "Priority Two Pediatric" }
+  },
+    {
+    "rule_id": "P2_PED_ABDPEL_STABLE_ISOLATED_ABD_TRAUMA",
+    "priority": "P2",
+    "priority_rank": 2,
+    "population": "pediatric",
+    "category": "Abdominal/Pelvic",
+    "criteria_text": "Hemodynamically stable isolated abdominal trauma",
+    "tags": ["abdominal"],
+
+    "severity": "medium",
+    "frequency_weight": 2,
+
+    "minimum_hospital_capability_requirement":"General Surgery",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 10, "section": "Priority Two Pediatric" }
+  },
+    {
+    "rule_id": "P2_PED_ABDPEL_STABLE_ISOLATED_SOLID_ORGAN_INJURY",
+    "priority": "P2",
+    "priority_rank": 2,
+    "population": "pediatric",
+    "category": "Abdominal/Pelvic",
+    "criteria_text": "Hemodynamically stable isolated solid organ injuries",
+    "tags": ["abdominal"],
+
+    "severity": "low",
+    "frequency_weight": 1,
+
+    "minimum_hospital_capability_requirement":"General Surgery",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 10, "section": "Priority Two Pediatric" }
+  },
+    {
+    "rule_id": "P2_PED_ABDPEL_STABLE_PELVIC_FRACTURES",
+    "priority": "P2",
+    "priority_rank": 2,
+    "population": "pediatric",
+    "category": "Abdominal/Pelvic",
+    "criteria_text": "Stable Pelvic Fractures",
+    "tags": ["skeletal"],
+
+    "severity": "high",
+    "frequency_weight": 3,
+
+    "minimum_hospital_capability_requirement":"Orthopedics",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 10, "section": "Priority Two Pediatric" }
+  },
+    {
+    "rule_id": "P2_PED_ABDPEL_SEATBELT_CONTUSIONS",
+    "priority": "P2",
+    "priority_rank": 2,
+    "population": "pediatric",
+    "category": "Abdominal/Pelvic",
+    "criteria_text": "Seat belt contusions",
+    "tags": ["abdominal"],
+
+    "severity": "medium",
+    "frequency_weight": 4,
+
+    "minimum_hospital_capability_requirement":"General Surgery",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 10, "section": "Priority Two Pediatric" }
+  },
+    {
+    "rule_id": "P2_PED_ABDPEL_VISCERAL_INJURIES",
+    "priority": "P2",
+    "priority_rank": 2,
+    "population": "pediatric",
+    "category": "Abdominal/Pelvic",
+    "criteria_text": "Visceral injuries",
+    "tags": ["vascular"],
+
+    "severity": "low",
+    "frequency_weight": 1,
+
+    "minimum_hospital_capability_requirement":"Vascular",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 10, "section": "Priority Two Pediatric" }
+  },
+    {
+    "rule_id": "P2_PED_CNS_HEAD_INJURY_GCS_GT_10",
+    "priority": "P2",
+    "priority_rank": 2,
+    "population": "pediatric",
+    "category": "Head & CNS",
+    "criteria_text": "Head Injury GCS >10",
+    "tags": ["neuro"],
+
+    "severity": "critical",
+    "frequency_weight": 4,
+
+    "minimum_hospital_capability_requirement":"Neurosurgery",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 11, "section": "Priority Two Pediatric" }
+  },
+      {
+    "rule_id": "P2_PED_CNS_HEAD_INJURY_LOC_LT_5_MIN",
+    "priority": "P2",
+    "priority_rank": 2,
+    "population": "pediatric",
+    "category": "Head & CNS",
+    "criteria_text": "Head injury with LOC <5 min",
+    "tags": ["neuro"],
+
+    "severity": "medium",
+    "frequency_weight": 3,
+
+    "minimum_hospital_capability_requirement":"Neurosurgery",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 11, "section": "Priority Two Pediatric" }
+  },
+      {
+    "rule_id": "P2_PED_CNS_HEAD_INJURY_TRANSIENT_NEURO_FINDINGS",
+    "priority": "P2",
+    "priority_rank": 2,
+    "population": "pediatric",
+    "category": "Head & CNS",
+    "criteria_text": "Head injury with transient neuro findings",
+    "tags": ["neuro"],
+
+    "severity": "high",
+    "frequency_weight": 3,
+
+    "minimum_hospital_capability_requirement":"Neurosurgery",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 11, "section": "Priority Two Pediatric" }
+  },
+      {
+    "rule_id": "P2_PED_FACE_ISOLATED_OPEN_FACIAL_FRACTURES",
+    "priority": "P2",
+    "priority_rank": 2,
+    "population": "pediatric",
+    "category": "Head & CNS",
+    "criteria_text": "Isolated open facial fractures",
+    "tags": ["maxillofacial"],
+
+    "severity": "medium",
+    "frequency_weight": 4,
+
+    "minimum_hospital_capability_requirement":"Face",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 11, "section": "Priority Two Pediatric" }
+  },
+      {
+    "rule_id": "P2_PED_FACE_ORBIT_TRAUMA_WITH_OR_WITHOUT_ENTRAPMENT",
+    "priority": "P2",
+    "priority_rank": 2,
+    "population": "pediatric",
+    "category": "Head & CNS",
+    "criteria_text": "Isolated orbit trauma with or without entrapments",
+    "tags": ["maxillofacial", "ophthalmology"],
+
+    "severity": "medium",
+    "frequency_weight": 3,
+
+    "minimum_hospital_capability_requirement":"Face",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 11, "section": "Priority Two Pediatric" }
+  },
+      {
+    "rule_id": "P2_PED_MSK_SINGLE_PROX_EXTREMITY_FX_HIGH_ENERGY",
+    "priority": "P2",
+    "priority_rank": 2,
+    "population": "pediatric",
+    "category": "Skeletal",
+    "criteria_text": "Single proximal extremity fractures, (including open) from high energy event",
+    "tags": ["skeletal", "mechanism"],
+
+    "severity": "high",
+    "frequency_weight": 5,
+
+    "minimum_hospital_capability_requirement":"Orthopedics",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 11, "section": "Priority Two Pediatric" }
+  },
+      {
+    "rule_id": "P2_PED_MSK_DISTAL_EXTREMITY_FX_HIGH_ENERGY",
+    "priority": "P2",
+    "priority_rank": 2,
+    "population": "pediatric",
+    "category": "Skeletal",
+    "criteria_text": "Distal extremity fractures, (including open) from high energy event",
+    "tags": ["skeletal", "mechanism"],
+
+    "severity": "medium",
+    "frequency_weight": 5,
+
+    "minimum_hospital_capability_requirement":"Orthopedics",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 11, "section": "Priority Two Pediatric" }
+  },
+      {
+    "rule_id": "P2_PED_MSK_ISOLATED_JOINT_DISLOC_NO_NVC_DEFICIT",
+    "priority": "P2",
+    "priority_rank": 2,
+    "population": "pediatric",
+    "category": "Skeletal",
+    "criteria_text": "Isolated joint dislocations – knee, hip, elbow, shoulder without neurovascular deficits",
+    "tags": ["skeletal"],
+
+    "severity": "medium",
+    "frequency_weight": 3,
+
+    "minimum_hospital_capability_requirement":"Orthopedics",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 11, "section": "Priority Two Pediatric" }
+  },
+      {
+    "rule_id": "P2_PED_MSK_UNSTABLE_LIGAMENT_INJURY_NO_NVC_DEFICIT",
+    "priority": "P2",
+    "priority_rank": 2,
+    "population": "pediatric",
+    "category": "Skeletal",
+    "criteria_text": "Unstable joint (ligament) injuries without neurovascular deficits",
+    "tags": ["skeletal"],
+
+    "severity": "medium",
+    "frequency_weight": 2,
+
+    "minimum_hospital_capability_requirement":"Orthopedics",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 11, "section": "Priority Two Pediatric" }
+  },
+      {
+    "rule_id": "P2_PED_COMORBIDITY_AGE_LT_5",
+    "priority": "P2",
+    "priority_rank": 2,
+    "population": "pediatric",
+    "category": "Comorbidity Considerations",
+    "criteria_text": "Age <5",
+    "tags": ["medical"],
+
+    "severity": "critical",
+    "frequency_weight": 2,
+
+    "minimum_hospital_capability_requirement":"General Surgery",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 11, "section": "Priority Two Pediatric" }
+  },
+      {
+    "rule_id": "P2_PED_COMORBIDITY_CHRONIC_DISEASE",
+    "priority": "P2",
+    "priority_rank": 2,
+    "population": "pediatric",
+    "category": "Comorbidity Considerations",
+    "criteria_text": "Known cardiac, respiratory or metabolic disease",
+    "tags": ["medical"],
+
+    "severity": "low",
+    "frequency_weight": 1,
+
+    "minimum_hospital_capability_requirement":"General Surgery",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 11, "section": "Priority Two Pediatric" }
+  },
+      {
+    "rule_id": "P2_PED_COMORBIDITY_IMMUNOSUPPRESSION",
+    "priority": "P2",
+    "priority_rank": 2,
+    "population": "pediatric",
+    "category": "Comorbidity Considerations",
+    "criteria_text": "Immunosuppression",
+    "tags": ["medical"],
+
+    "severity": "low",
+    "frequency_weight": 1,
+
+    "minimum_hospital_capability_requirement":"General Surgery",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 11, "section": "Priority Two Pediatric" }
+  },
+      {
+    "rule_id": "P2_PED_COMORBIDITY_ANTICOAG_OR_BLEEDING_DISORDER",
+    "priority": "P2",
+    "priority_rank": 2,
+    "population": "pediatric",
+    "category": "Comorbidity Considerations",
+    "criteria_text": "Bleeding disorder or anticoagulants",
+    "tags": ["medical"],
+
+    "severity": "high",
+    "frequency_weight": 1,
+
+    "minimum_hospital_capability_requirement":"General Surgery",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 11, "section": "Priority Two Pediatric" }
+  },
+      {
+    "rule_id": "P2_PED_MECH_EJECTION_FROM_ENCLOSED_VEHICLE",
+    "priority": "P2",
+    "priority_rank": 2,
+    "population": "pediatric",
+    "category": "Mechanism of injury Alone",
+    "criteria_text": "Ejection of patient from enclosed vehicle",
+    "tags": ["mechanism"],
+
+    "severity": "high",
+    "frequency_weight": 3,
+
+    "minimum_hospital_capability_requirement":"General Surgery",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 11, "section": "Priority Two Pediatric" }
+  },
+      {
+    "rule_id": "P2_PED_MECH_AUTO_PED_BIKE_MOTO_THROWN_OR_RUN_OVER",
+    "priority": "P2",
+    "priority_rank": 2,
+    "population": "pediatric",
+    "category": "Mechanism of injury Alone",
+    "criteria_text": "Pediatric auto/pedestrian, auto/bike, or motorcycle crash with significant impact and patient thrown or run over by vehicle",
+    "tags": ["mechanism"],
+
+    "severity": "critical",
+    "frequency_weight": 2,
+
+    "minimum_hospital_capability_requirement":"General Surgery",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 11, "section": "Priority Two Pediatric" }
+  },
+      {
+    "rule_id": "P2_PED_MECH_FALL_GT_10_FT_OR_2X_3X_HEIGHT",
+    "priority": "P2",
+    "priority_rank": 2,
+    "population": "pediatric",
+    "category": "Mechanism of injury Alone",
+    "criteria_text": "Falls >10 feet or distance 2-3 times height of patient",
+    "tags": ["mechanism"],
+
+    "severity": "high",
+    "frequency_weight": 2,
+
+    "minimum_hospital_capability_requirement":"General Surgery",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 11, "section": "Priority Two Pediatric" }
+  },
+      {
+    "rule_id": "P2_PED_MECH_SIGNIFICANT_ASSAULT_OR_ALTERCATION",
+    "priority": "P2",
+    "priority_rank": 2,
+    "population": "pediatric",
+    "category": "Mechanism of injury Alone",
+    "criteria_text": "Significant assault or altercations",
+    "tags": ["mechanism"],
+
+    "severity": "high",
+    "frequency_weight": 2,
+
+    "minimum_hospital_capability_requirement":"General Surgery",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 11, "section": "Priority Two Pediatric" }
+  },
+      {
+    "rule_id": "P2_PED_MECH_OTHER_HIGH_ENERGY_UNRESTRAINED_DAMAGE",
+    "priority": "P2",
+    "priority_rank": 2,
+    "population": "pediatric",
+    "category": "Mechanism of injury Alone",
+    "criteria_text": "Other “high energy” events (e.g., patients involved with motor vehicle crashes with significant vehicular damage and not using personal safety restraints)",
+    "tags": ["mechanism"],
+
+    "severity": "high",
+    "frequency_weight": 3,
+
+    "minimum_hospital_capability_requirement":"General Surgery",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 11, "section": "Priority Two Pediatric" }
+  },
+      {
+    "rule_id": "P2_PED_MECH_ATV_SIGNIFICANT_FORCES",
+    "priority": "P2",
+    "priority_rank": 2,
+    "population": "pediatric",
+    "category": "Mechanism of injury Alone",
+    "criteria_text": "ATV with significant forces",
+    "tags": ["mechanism"],
+
+    "severity": "high",
+    "frequency_weight": 3,
+
+    "minimum_hospital_capability_requirement":"General Surgery",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 11, "section": "Priority Two Pediatric" }
+  },
+      {
+    "rule_id": "P2_PED_MECH_WATERCRAFT_OR_AIRCRAFT_SIGNIFICANT_FORCES",
+    "priority": "P2",
+    "priority_rank": 2,
+    "population": "pediatric",
+    "category": "Mechanism of injury Alone",
+    "criteria_text": "Watercraft or aircraft with significant forces",
+    "tags": ["mechanism"],
+
+    "severity": "high",
+    "frequency_weight": 2,
+
+    "minimum_hospital_capability_requirement":"General Surgery",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 11, "section": "Priority Two Pediatric" }
+  },
+      {
+    "rule_id": "P2_PED_MECH_EQUINE_OR_RODEO_SIGNIFICANT_FORCES",
+    "priority": "P2",
+    "priority_rank": 2,
+    "population": "pediatric",
+    "category": "Mechanism of injury Alone",
+    "criteria_text": "Equine or rodeo accidents with significant forces",
+    "tags": ["mechanism"],
+
+    "severity": "high",
+    "frequency_weight": 1,
+
+    "minimum_hospital_capability_requirement":"General Surgery",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 11, "section": "Priority Two Pediatric" }
+  }
+]

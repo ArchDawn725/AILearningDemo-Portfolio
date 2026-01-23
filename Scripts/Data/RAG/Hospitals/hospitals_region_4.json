@@ -1,0 +1,212 @@
+{
+  "region": 4,
+  "state": "OK",
+  "description": "Oklahoma Trauma Region 4",
+  "hospitals": [
+        {
+      "hospital_id": "ok_region4_sjmc_sapulpa",
+      "name": "Ascension St John Sapulpa",
+      "city": "Sapulpa",
+      "ems_agency": "Ascension",
+      "trauma_level": 4,
+      "trauma_rotation": null,
+      "location": { "lat": 35.993213625561424,  "lon": -96.10024401960337 },
+      "capabilities": [
+        "er_24_7"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+            {
+      "hospital_id": "ok_region4_carrus_lakeside",
+      "name": "Carrus Lakeside Hospital",
+      "city": "Bristow",
+      "ems_agency": "Carrus",
+      "trauma_level": 4,
+      "trauma_rotation": null,
+      "location": { "lat": 35.8339596625238,  "lon": -96.4013923447469 },
+      "capabilities": [
+        "er_24_7"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+            {
+      "hospital_id": "ok_region4_ww_hastings",
+      "name": "Cherokee Nation WW Hastings Hospital",
+      "city": "Tahlequah",
+      "ems_agency": "Cherokee Nation",
+      "trauma_level": null,
+      "trauma_rotation": null,
+      "location": { "lat": 35.912147241080824,  "lon": -94.95052930611493 },
+      "capabilities": [
+        "er_24_7",
+        "general_surgery",
+        "orthopedics",
+        "obstetrics"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+            {
+      "hospital_id": "ok_region4_drumright_regional",
+      "name": "Drumright Regional Hospital",
+      "city": "Drumright",
+      "ems_agency": "Drumright",
+      "trauma_level": 4,
+      "trauma_rotation": null,
+      "location": { "lat": 35.99839315243239,  "lon": -96.6059925465885 },
+      "capabilities": [
+        "er_24_7"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+            {
+      "hospital_id": "ok_region4_haskell_regional",
+      "name": "Haskell Regional Hospital",
+      "city": "Haskell",
+      "ems_agency": "Haskell",
+      "trauma_level": 4,
+      "trauma_rotation": null,
+      "location": { "lat": 35.26155512173989,  "lon": -95.12890407546311 },
+      "capabilities": [
+        "er_24_7"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+            {
+      "hospital_id": "ok_region4_hillcrest_henryetta",
+      "name": "Hillcrest Hospital Henryetta",
+      "city": "Henryetta",
+      "ems_agency": "Hillcrest",
+      "trauma_level": 4,
+      "trauma_rotation": null,
+      "location": { "lat": 35.43851677912773,  "lon": -96.01640332703391 },
+      "capabilities": [
+        "er_24_7"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+            {
+      "hospital_id": "ok_region4_stilwell_memorial",
+      "name": "Stilwell Memorial Hospital",
+      "city": "Stilwell",
+      "ems_agency": "Stilwell",
+      "trauma_level": 4,
+      "trauma_rotation": null,
+      "location": { "lat": 35.809548796974596,  "lon": -94.64311880427007 },
+      "capabilities": [
+        "er_24_7",
+        "orthopedics",        
+        "obstetrics"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+            {
+      "hospital_id": "ok_region4_creek_nation_okmulgee",
+      "name": "Muscogee Creek Nation Medical Center",
+      "city": "Okmulgee",
+      "ems_agency": "Muscogee Nation",
+      "trauma_level": 4,
+      "trauma_rotation": null,
+      "location": { "lat": 35.611431809963065,  "lon": -95.95227301962353 },
+      "capabilities": [
+        "er_24_7"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+            {
+      "hospital_id": "ok_region4_nhs_sequoyah",
+      "name": "Northeastern Health System Sequoyah",
+      "city": "Sequoyah",
+      "ems_agency": "Northeastern",
+      "trauma_level": 4,
+      "trauma_rotation": null,
+      "location": { "lat": 35.46401537974973,  "lon": -94.78817817360218 },
+      "capabilities": [
+        "er_24_7"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+            {
+      "hospital_id": "ok_region4_nhs_tahlequah",
+      "name": "Northeastern Health System Tahlequah",
+      "city": "Tahlequah",
+      "ems_agency": "Northeastern",
+      "trauma_level": 3,
+      "trauma_rotation": null,
+      "location": { "lat": 35.91413707192285,  "lon": -94.95023661775723 },
+      "capabilities": [
+        "er_24_7",
+        "general_surgery",
+        "orthopedics",
+        "neurosurgery",
+        "obstetrics"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+            {
+      "hospital_id": "ok_region4_sfh_muskogee",
+      "name": "Saint Francis Hospital Muskogee",
+      "city": "Muskogee",
+      "ems_agency": "Saint Francis",
+      "trauma_level": 3,
+      "trauma_rotation": null,
+      "location": { "lat": 35.752683539649155,  "lon": -95.40612354660152 },
+      "capabilities": [
+        "er_24_7",
+        "general_surgery",
+        "orthopedics",
+        "obstetrics"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+            {
+      "hospital_id": "ok_region4_wagoner_community",
+      "name": "Wagoner Community Hospital",
+      "city": "Wagoner",
+      "ems_agency": "Wagoner County",
+      "trauma_level": 4,
+      "trauma_rotation": null,
+      "location": { "lat": 35.96185310910962,  "lon": -95.39234508706863 },
+      "capabilities": [
+        "er_24_7",
+        "orthopedics"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    }
+  ]
+}

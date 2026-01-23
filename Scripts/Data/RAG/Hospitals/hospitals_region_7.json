@@ -1,0 +1,213 @@
+{
+  "region": 7,
+  "state": "OK",
+  "description": "Oklahoma Trauma Region 7",
+  "hospitals": [
+            {
+      "hospital_id": "ok_region7_sjmc_broken_arrow",
+      "name": "Ascension St John Broken Arrow",
+      "city": "Tulsa",
+      "ems_agency": "Ascension",
+      "trauma_level": 4,
+      "trauma_rotation": null,
+      "location": { "lat": 36.07835208263627, "lon": -95.80076828892354 },
+      "capabilities": [
+        "er_24_7"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+                {
+      "hospital_id": "ok_region7_sjmc",
+      "name": "Ascension St John Medical Center",
+      "city": "Tulsa",
+      "ems_agency": "Ascension",
+      "trauma_level": 1,
+      "trauma_rotation": { "group": "tulsa_p1", "rule": "even_days" },
+      "location": { "lat": 36.13412905654903, "lon": -95.96665506868774 },
+      "capabilities": [
+        "er_24_7",
+        "facial_trauma",
+        "general_surgery",
+        "hand_surgery",
+        "neurosurgery",
+        "ophthalmology",
+        "orthopedics",
+        "trauma_surgery",
+        "cardiothoracic",
+        "vascular",
+        "acetabular_surgery",
+        "plastic_surgery",
+        "obstetrics"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+                {
+      "hospital_id": "ok_region7_sjmc_owasso",
+      "name": "Ascension St John Owasso",
+      "city": "Tulsa",
+      "ems_agency": "Ascension",
+      "trauma_level": 4,
+      "trauma_rotation": null,
+      "location": { "lat": 36.299397772970806, "lon": -95.83543684346554 },
+      "capabilities": [
+        "er_24_7",
+        "general_surgery",
+        "orthopedics",
+        "obstetrics"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+                {
+      "hospital_id": "ok_region7_bailey_med",
+      "name": "Bailey Medical Center",
+      "city": "Tulsa",
+      "ems_agency": "Bailey",
+      "trauma_level": 4,
+      "trauma_rotation": null,
+      "location": { "lat": 36.30521113670396, "lon": -95.85302972884485 },
+      "capabilities": [
+        "er_24_7",
+        "general_surgery",
+        "bariatric",
+        "obstetrics"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+                {
+      "hospital_id": "ok_region7_hillcrest_south",
+      "name": "Hillcrest Hospital South",
+      "city": "Tulsa",
+      "ems_agency": "Hillcrest",
+      "trauma_level": 3,
+      "trauma_rotation": { "group": "tulsa_p3", "rule": "even_days" },
+      "location": { "lat": 36.03563525685843, "lon": -95.86367568283124 },
+      "capabilities": [
+        "er_24_7",
+        "general_surgery",
+        "orthopedics",
+        "obstetrics"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+                {
+      "hospital_id": "ok_region7_hillcrest_med",
+      "name": "Hillcrest Medical Center",
+      "city": "Tulsa",
+      "ems_agency": "Hillcrest",
+      "trauma_level": 3,
+      "trauma_rotation": { "group": "tulsa_p3", "rule": "even_days" },
+      "location": { "lat": 36.14642680448444, "lon": -95.96766979654562 },
+      "capabilities": [
+        "er_24_7",
+        "general_surgery",
+        "orthopedics",
+        "neurosurgery",
+        "cardiothoracic",
+        "vascular",
+        "burn",
+        "obstetrics"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+                {
+      "hospital_id": "ok_region7_osu",
+      "name": "Oklahoma State University Medical Center",
+      "city": "Tulsa",
+      "ems_agency": "OSU",
+      "trauma_level": 3,
+      "trauma_rotation": { "group": "tulsa_p3", "rule": "odd_days" },
+      "location": { "lat": 36.146868380010915, "lon": -96.00009864094004 },
+      "capabilities": [
+        "er_24_7",
+        "general_surgery",
+        "orthopedics",
+        "obstetrics"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+                {
+      "hospital_id": "ok_region7_sfh",
+      "name": "Saint Francis Hospital",
+      "city": "Tulsa",
+      "ems_agency": "Saint Francis",
+      "trauma_level": 1,
+      "trauma_rotation": { "group": "tulsa_p1", "rule": "odd_days" },
+      "location": { "lat": 36.07179529249871, "lon": -95.91986909452119 },
+      "capabilities": [
+        "er_24_7",
+        "facial_trauma",
+        "general_surgery",
+        "hand_surgery",
+        "neurosurgery",
+        "orthopedics",
+        "trauma_surgery",
+        "cardiothoracic",
+        "vascular",
+        "pediatric",
+        "acetabular_surgery",
+        "plastic_surgery",
+        "obstetrics"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+                {
+      "hospital_id": "ok_region7_sfh_south",
+      "name": "Saint Francis Hospital South",
+      "city": "Tulsa",
+      "ems_agency": "Saint Francis",
+      "trauma_level": 3,
+      "trauma_rotation": { "group": "tulsa_p3", "rule": "odd_days" },
+      "location": { "lat": 36.033508218946665, "lon": -95.85765597543288 },
+      "capabilities": [
+        "er_24_7",
+        "general_surgery",
+        "orthopedics",
+        "obstetrics"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+                {
+      "hospital_id": "ok_region7_tulsa_er",
+      "name": "Tulsa ER & Hospital",
+      "city": "Tulsa",
+      "ems_agency": "Tulsa",
+      "trauma_level": 4,
+      "trauma_rotation": null,
+      "location": { "lat": 36.06208382407473, "lon": -96.00123620611663 },
+      "capabilities": [
+        "er_24_7"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    }
+  ]
+}

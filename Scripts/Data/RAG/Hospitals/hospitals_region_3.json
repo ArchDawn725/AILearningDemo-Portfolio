@@ -1,0 +1,384 @@
+{
+  "region": 3,
+  "state": "OK",
+  "description": "Oklahoma Trauma Region 3",
+  "hospitals": [
+        {
+      "hospital_id": "ok_region3_alliancehealth_madill",
+      "name": "AllianceHealth Madill",
+      "city": "Madill",
+      "ems_agency": "AllianceHealth",
+      "trauma_level": 4,
+      "trauma_rotation": null,
+      "location": { "lat": 34.08127208024988,  "lon": -96.77762549512153 },
+      "capabilities": [
+        "er_24_7"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+            {
+      "hospital_id": "ok_region3_arbuckle_memorial",
+      "name": "Arbuckle Memorial Hospital",
+      "city": "Arbuckle",
+      "ems_agency": "Arbuckle",
+      "trauma_level": 4,
+      "trauma_rotation": null,
+      "location": { "lat": 34.505297289855086,  "lon": -96.9959973755124 },
+      "capabilities": [
+        "er_24_7"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+            {
+      "hospital_id": "ok_region3_carnegie_tri_municipal",
+      "name": "Carnegie Tri-County Municipal Hospital",
+      "city": "Carnegie",
+      "ems_agency": "Carnegie County",
+      "trauma_level": 4,
+      "trauma_rotation": null,
+      "location": { "lat": 35.10753770461638,  "lon": -98.60513204479614 },
+      "capabilities": [
+        "er_24_7"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+            {
+      "hospital_id": "ok_region3_chickasaw_nation_med",
+      "name": "Chickasaw Nation Medical Center",
+      "city": "Ada",
+      "ems_agency": "Chickasaw Nation",
+      "trauma_level": 4,
+      "trauma_rotation": null,
+      "location": { "lat": 34.731660007355096,  "lon": -96.6456040457898 },
+      "capabilities": [
+        "er_24_7",
+        "general_surgery",
+        "obstetrics"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+            {
+      "hospital_id": "ok_region3_comanche_county",
+      "name": "Comanche County Memorial Hospital",
+      "city": "Lawton",
+      "ems_agency": "Comanche County",
+      "trauma_level": 3,
+      "trauma_rotation": null,
+      "location": { "lat": 34.61011273644784,  "lon": -98.43516283220747 },
+      "capabilities": [
+        "er_24_7",
+        "general_surgery",
+        "orthopedics",
+        "neurosurgery",
+        "obstetrics"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+            {
+      "hospital_id": "ok_region3_duncan_regional",
+      "name": "Duncan Regional Hospital",
+      "city": "Duncan",
+      "ems_agency": "Duncan",
+      "trauma_level": 3,
+      "trauma_rotation": null,
+      "location": { "lat": 34.526092035917756,  "lon": -97.97816633947683 },
+      "capabilities": [
+        "er_24_7",
+        "general_surgery",
+        "orthopedics",
+        "obstetrics"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+            {
+      "hospital_id": "ok_region3_elkview_general",
+      "name": "Elkview General Hospital",
+      "city": "Elkview",
+      "ems_agency": "Elkview",
+      "trauma_level": 4,
+      "trauma_rotation": null,
+      "location": { "lat": 35.03793999343244,  "lon": -99.09861167548497 },
+      "capabilities": [
+        "er_24_7"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+            {
+      "hospital_id": "ok_region3_exceptional_community",
+      "name": "Exceptional Community Hospital",
+      "city": "Ardmore",
+      "ems_agency": "Exceptional",
+      "trauma_level": 4,
+      "trauma_rotation": null,
+      "location": { "lat": 35.21125844402677,  "lon": -97.12307468832536 },
+      "capabilities": [
+        "er_24_7"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+            {
+      "hospital_id": "ok_region3_grady_memorial",
+      "name": "Grady Memorial Hospital",
+      "city": "Chickasha",
+      "ems_agency": "Grady",
+      "trauma_level": 3,
+      "trauma_rotation": null,
+      "location": { "lat": 35.04951372130241,  "lon": -97.96054543315572 },
+      "capabilities": [
+        "er_24_7",
+        "general_surgery",
+        "orthopedics",
+        "obstetrics"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+            {
+      "hospital_id": "ok_region3_harmon_memorial",
+      "name": "Harmon Memorial Hospital",
+      "city": "Hollis",
+      "ems_agency": "Harmon County",
+      "trauma_level": 4,
+      "trauma_rotation": null,
+      "location": { "lat": 34.6924402807231,  "lon": -99.91431087550284 },
+      "capabilities": [
+        "er_24_7"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+            {
+      "hospital_id": "ok_region3_jackson_county",
+      "name": "Jackson County Memorial Hospital",
+      "city": "Altus",
+      "ems_agency": "Jackson County",
+      "trauma_level": 4,
+      "trauma_rotation": null,
+      "location": { "lat": 34.63575795046304,  "lon": -99.31835800434139 },
+      "capabilities": [
+        "er_24_7",
+        "general_surgery",
+        "orthopedics",
+        "obstetrics"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+            {
+      "hospital_id": "ok_region3_jefferson_county",
+      "name": "Jefferson County Hospital",
+      "city": "Waurika",
+      "ems_agency": "Jefferson County",
+      "trauma_level": 4,
+      "trauma_rotation": null,
+      "location": { "lat": 34.30033732578443,  "lon": -97.9389047944159 },
+      "capabilities": [
+        "er_24_7"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+            {
+      "hospital_id": "ok_region3_lawton_indian",
+      "name": "Lawton Indian Hospital",
+      "city": "Lawton",
+      "ems_agency": "Lawton",
+      "trauma_level": null,
+      "trauma_rotation": null,
+      "location": { "lat": 34.62774565346592,  "lon": -98.38434176386274 },
+      "capabilities": [
+        "er_24_7",
+        "general_surgery"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+            {
+      "hospital_id": "ok_region3_lindsay_municipal",
+      "name": "Lindsay Municipal Hospital",
+      "city": "Lindsay",
+      "ems_agency": "Lindsay",
+      "trauma_level": 4,
+      "trauma_rotation": null,
+      "location": { "lat": 34.83933801739064,  "lon": -97.62648339268752 },
+      "capabilities": [
+        "er_24_7"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+            {
+      "hospital_id": "ok_region3_mangum_regional",
+      "name": "Mangum Regional Medical Center",
+      "city": "Mangum",
+      "ems_agency": "Mangum",
+      "trauma_level": 4,
+      "trauma_rotation": null,
+      "location": { "lat": 34.89244627524807,  "lon": -99.50146408898553 },
+      "capabilities": [
+        "er_24_7"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+            {
+      "hospital_id": "ok_region3_mercy_love",
+      "name": "Mercy Health Love County",
+      "city": "Marietta",
+      "ems_agency": "Mercy",
+      "trauma_level": 4,
+      "trauma_rotation": null,
+      "location": { "lat": 33.94310938750685,  "lon": -97.13065169273317 },
+      "capabilities": [
+        "er_24_7"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+            {
+      "hospital_id": "ok_region3_mercy_ada",
+      "name": "Mercy Hospital Ada",
+      "city": "Ada",
+      "ems_agency": "Mercy",
+      "trauma_level": 3,
+      "trauma_rotation": null,
+      "location": { "lat": 34.778267133076305,  "lon": -96.63341180440437 },
+      "capabilities": [
+        "er_24_7",
+        "general_surgery",
+        "orthopedics",
+        "obstetrics"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+            {
+      "hospital_id": "ok_region3_mercy_ardmore",
+      "name": "Mercy Hospital Ardmore",
+      "city": "Ardmore",
+      "ems_agency": "Mercy",
+      "trauma_level": 3,
+      "trauma_rotation": null,
+      "location": { "lat": 34.18920301778697, "lon": -97.14082610251458 },
+      "capabilities": [
+        "er_24_7",
+        "general_surgery",
+        "orthopedics",
+        "obstetrics"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+            {
+      "hospital_id": "ok_region3_mercy_healdton",
+      "name": "Mercy Hospital Healdton",
+      "city": "Healdton",
+      "ems_agency": "Mercy",
+      "trauma_level": 4,
+      "trauma_rotation": null,
+      "location": { "lat": 34.22309889528807,  "lon": -97.49143668901976 },
+      "capabilities": [
+        "er_24_7"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+            {
+      "hospital_id": "ok_region3_mercy_tishomingo",
+      "name": "Mercy Hospital Tishomingo",
+      "city": "Tishomingo",
+      "ems_agency": "Mercy",
+      "trauma_level": 4,
+      "trauma_rotation": null,
+      "location": { "lat": 34.222964197159506,  "lon": -96.674893592719 },
+      "capabilities": [
+        "er_24_7"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+            {
+      "hospital_id": "ok_region3_southwestern_med",
+      "name": "Southwestern Medical Center",
+      "city": "Lawton",
+      "ems_agency": "Southwestern",
+      "trauma_level": 4,
+      "trauma_rotation": null,
+      "location": { "lat": 34.59310725335073,  "lon": -98.46272305488617 },
+      "capabilities": [
+        "er_24_7",
+        "general_surgery",
+        "orthopedics",
+        "obstetrics"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+            {
+      "hospital_id": "ok_region3_anadarko_physicians",
+      "name": "The Physician's Hospital in Anadarko",
+      "city": "Anadarko",
+      "ems_agency": "Anadarko",
+      "trauma_level": 4,
+      "trauma_rotation": null,
+      "location": { "lat": 35.07076508240477,  "lon": -98.22845383315465 },
+      "capabilities": [
+        "er_24_7"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    }
+  ]
+}

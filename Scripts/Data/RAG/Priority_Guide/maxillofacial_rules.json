@@ -1,0 +1,223 @@
+[
+  {
+    "rule_id": "P1_MAX_PANFACIAL_LEFORT_OR_ZMC_WITH_MANDIBLE",
+    "priority": "P1",
+    "priority_rank": 1,
+    "population": "any",
+    "category": "Priority One Maxillofacial",
+    "criteria_text": "Panfacial trauma with Lefort type (I, II, or III) or zygomaticomalar fracture with mandibular fracture",
+    "tags": ["maxillofacial"],
+
+    "severity": "high",
+    "frequency_weight": 2,
+
+    "minimum_hospital_capability_requirement":"Face",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 18, "section": "Maxillofacial Patients" }
+  },
+    {
+    "rule_id": "P1_MAX_BILATERAL_MANDIBLE_FLAIL_SYMPHYSIS",
+    "priority": "P1",
+    "priority_rank": 1,
+    "population": "any",
+    "category": "Priority One Maxillofacial",
+    "criteria_text": "Bilateral fracture of the mandible with flail symphaseal segment",
+    "tags": ["maxillofacial"],
+
+    "severity": "high",
+    "frequency_weight": 4,
+
+    "minimum_hospital_capability_requirement":"Face",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 18, "section": "Maxillofacial Patients" }
+  },
+    {
+    "rule_id": "P1_MAX_MULTIPLE_MANDIBLE_FX_WITH_AIRWAY",
+    "priority": "P1",
+    "priority_rank": 1,
+    "population": "any",
+    "category": "Priority One Maxillofacial",
+    "criteria_text": "Multiple severe mandibular fractures with tracheostomy or intubation",
+    "tags": ["maxillofacial"],
+
+    "severity": "medium",
+    "frequency_weight": 1,
+
+    "minimum_hospital_capability_requirement":"Face",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 18, "section": "Maxillofacial Patients" }
+  },
+    {
+    "rule_id": "P1_MAX_DEPRESSED_ZMC_WITH_MUSCLE_OR_OPTIC_ENTRAPMENT",
+    "priority": "P1",
+    "priority_rank": 1,
+    "population": "any",
+    "category": "Priority One Maxillofacial",
+    "criteria_text": "Depressed zygomaticomalar fractures with entrapment of the inferior rectus muscle or impingement on the optic nerve bundle ",
+    "tags": ["maxillofacial", "ophthalmology"],
+
+    "severity": "high",
+    "frequency_weight": 2,
+
+    "minimum_hospital_capability_requirement":"Face",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 18, "section": "Maxillofacial Patients" }
+  },
+    {
+    "rule_id": "P1_MAX_FACIAL_LACERATION_MAJOR_VESSEL_OR_NERVE",
+    "priority": "P1",
+    "priority_rank": 1,
+    "population": "any",
+    "category": "Priority One Maxillofacial",
+    "criteria_text": "Facial lacerations that involve major vessels, major branches of the facial nerve, or the parotid duct",
+    "tags": ["maxillofacial", "ophthalmology"],
+
+    "severity": "high",
+    "frequency_weight": 2,
+
+    "minimum_hospital_capability_requirement":"Face",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 18, "section": "Maxillofacial Patients" }
+  },
+    {
+    "rule_id": "P2_MAX_OPEN_FACIAL_FRACTURES",
+    "priority": "P2",
+    "priority_rank": 2,
+    "population": "any",
+    "category": "Priority Two Maxillofacial",
+    "criteria_text": "Open facial fractures",
+    "tags": ["maxillofacial"],
+
+    "severity": "medium",
+    "frequency_weight": 2,
+
+    "minimum_hospital_capability_requirement":"Face",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 18, "section": "Maxillofacial Patients" }
+  },
+      {
+    "rule_id": "P2_MAX_ISOLATED_ORBIT_FX_NO_VISUAL_DEFICIT",
+    "priority": "P2",
+    "priority_rank": 2,
+    "population": "any",
+    "category": "Priority Two Maxillofacial",
+    "criteria_text": "Isolated orbit trauma with or without entrapments, without visual deficits",
+    "tags": ["maxillofacial", "ophthalmology"],
+
+    "severity": "medium",
+    "frequency_weight": 3,
+
+    "minimum_hospital_capability_requirement":"Face",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 18, "section": "Maxillofacial Patients" }
+  },
+      {
+    "rule_id": "P2_MAX_MAJOR_FACIAL_LACERATIONS",
+    "priority": "P2",
+    "priority_rank": 2,
+    "population": "any",
+    "category": "Priority Two Maxillofacial",
+    "criteria_text": "Major facial lacerations",
+    "tags": ["maxillofacial"],
+
+    "severity": "medium",
+    "frequency_weight": 4,
+
+    "minimum_hospital_capability_requirement":"Face",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 18, "section": "Maxillofacial Patients" }
+  },
+      {
+    "rule_id": "P3_MAX_ANTERIOR_FRONTAL_SINUS_FX",
+    "priority": "P3",
+    "priority_rank": 3,
+    "population": "any",
+    "category": "Priority Three Maxillofacial",
+    "criteria_text": "Isolated anterior frontal sinus fracture",
+    "tags": ["maxillofacial"],
+
+    "severity": "medium",
+    "frequency_weight": 4,
+
+    "minimum_hospital_capability_requirement":"Face",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 18, "section": "Maxillofacial Patients" }
+  },
+        {
+    "rule_id": "P3_MAX_NASOETHMOIDAL_FRACTURE",
+    "priority": "P3",
+    "priority_rank": 3,
+    "population": "any",
+    "category": "Priority Three Maxillofacial",
+    "criteria_text": "Isolated naso-ethmoidal fracture",
+    "tags": ["maxillofacial"],
+
+    "severity": "medium",
+    "frequency_weight": 2,
+
+    "minimum_hospital_capability_requirement":"Face",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 18, "section": "Maxillofacial Patients" }
+  },
+        {
+    "rule_id": "P3_MAX_ZYGOMATIC_ARCH_FRACTURE",
+    "priority": "P3",
+    "priority_rank": 3,
+    "population": "any",
+    "category": "Priority Three Maxillofacial",
+    "criteria_text": "Zygomatic arch fracture",
+    "tags": ["maxillofacial"],
+
+    "severity": "medium",
+    "frequency_weight": 4,
+
+    "minimum_hospital_capability_requirement":"Face",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 18, "section": "Maxillofacial Patients" }
+  },
+        {
+    "rule_id": "P3_MAX_MANDIBLE_FRACTURE",
+    "priority": "P3",
+    "priority_rank": 3,
+    "population": "any",
+    "category": "Priority Three Maxillofacial",
+    "criteria_text": "Mandible fracture",
+    "tags": ["maxillofacial"],
+
+    "severity": "high",
+    "frequency_weight": 5,
+
+    "minimum_hospital_capability_requirement":"Face",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 18, "section": "Maxillofacial Patients" }
+  },
+        {
+    "rule_id": "P3_MAX_NASAL_SIMPLE_OR_CLOSED_NO_SEPTAL_HEMATOMA",
+    "priority": "P3",
+    "priority_rank": 3,
+    "population": "any",
+    "category": "Priority Three Maxillofacial",
+    "criteria_text": "Nasal [Closed or simple laceration, no septal hematoma]",
+    "tags": ["maxillofacial"],
+
+    "severity": "high",
+    "frequency_weight": 5,
+
+    "minimum_hospital_capability_requirement":"Face",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 18, "section": "Maxillofacial Patients" }
+  }
+]

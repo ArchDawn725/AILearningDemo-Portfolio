@@ -1,0 +1,154 @@
+{
+  "state": "AR",
+  "description": "Out-of-state hospitals: Arkansas",
+  "hospitals": [
+      {
+      "hospital_id": "ar_childrens_hospital",
+      "name": "Arkansas Children's Hospital",
+      "city": "Springdale",
+      "ems_agency": "Arkansas",
+      "trauma_level": 1,
+      "trauma_rotation": null,
+      "location": { "lat": 34.743194477292775,   "lon": -92.29232569942101 },
+      "capabilities": [
+        "er_24_7",
+        "facial_trauma",
+        "general_surgery",
+        "hand_surgery",
+        "neurosurgery",
+        "orthopedics",
+        "trauma_surgery",
+        "cardiothoracic",
+        "vascular",
+        "acetabular_surgery",
+        "plastic_surgery",
+        "obstetrics",
+        "pediatric"
+      ],
+      "sources": [
+        { "type": "arkansas_doh_designated_trauma_centers_pdf", "access": "public", "as_of": "2025-01-24", "ref": "https://healthy.arkansas.gov/wp-content/uploads/Designated-Trauma-Centers-12425.pdf" }
+      ]
+    },
+        
+            {
+      "hospital_id": "ar_baptist_fort_smith",
+      "name": "Baptist Health Fort Smith",
+      "city": "Fort Smith",
+      "ems_agency": "Integris",
+      "trauma_level": 3,
+      "trauma_rotation": null,
+      "location": { "lat": 35.37432948959648,   "lon": -94.41988450588082 },
+      "capabilities": [
+        "er_24_7",
+        "general_surgery",
+        "hand_surgery",
+        "neurosurgery",
+        "orthopedics",
+        "obstetrics"
+      ],
+      "sources": [
+        { "type": "arkansas_doh_designated_trauma_centers_pdf", "access": "public", "as_of": "2025-01-24", "ref": "https://healthy.arkansas.gov/wp-content/uploads/Designated-Trauma-Centers-12425.pdf" }
+      ]
+    },
+      {
+      "hospital_id": "ar_st_vincent_hot_springs",
+      "name": "CHI St. Vincent Hot Springs",
+      "city": "Hot Springs",
+      "ems_agency": "St. Vincent",
+      "trauma_level": 2,
+      "trauma_rotation": null,
+      "location": { "lat": 34.468158588382046,   "lon": -93.06636349084715 },
+      "capabilities": [
+        "er_24_7",
+        "facial_trauma",
+        "general_surgery",
+        "hand_surgery",
+        "neurosurgery",
+        "orthopedics",
+        "trauma_surgery",
+        "cardiothoracic",
+        "vascular",
+        "acetabular_surgery",
+        "plastic_surgery",
+        "obstetrics"
+      ],
+      "sources": [
+        { "type": "arkansas_doh_designated_trauma_centers_pdf", "access": "public", "as_of": "2025-01-24", "ref": "https://healthy.arkansas.gov/wp-content/uploads/Designated-Trauma-Centers-12425.pdf" }
+      ]
+    },
+            {
+      "hospital_id": "ar_mercy_fort_smith",
+      "name": "Mercy Hospital Fort Smith",
+      "city": "Fort Smith",
+      "ems_agency": "Mercy",
+      "trauma_level": 3,
+      "trauma_rotation": null,
+      "location": { "lat": 35.35507237670423,   "lon": -94.35199647360787 },
+      "capabilities": [
+        "er_24_7",
+        "general_surgery",
+        "hand_surgery",
+        "neurosurgery",
+        "orthopedics",
+        "obstetrics"
+      ],
+      "sources": [
+        { "type": "arkansas_doh_designated_trauma_centers_pdf", "access": "public", "as_of": "2025-01-24", "ref": "https://healthy.arkansas.gov/wp-content/uploads/Designated-Trauma-Centers-12425.pdf" }
+      ]
+    },
+          
+            
+                {
+      "hospital_id": "ar_uams_little_rock",
+      "name": "UAMS Medical Center",
+      "city": "Little Rock",
+      "ems_agency": "Arkansas",
+      "trauma_level": 1,
+      "trauma_rotation": null,
+      "location": { "lat": 34.75071032698782,   "lon": -92.32000745836996 },
+      "capabilities": [
+        "er_24_7",
+        "facial_trauma",
+        "general_surgery",
+        "hand_surgery",
+        "neurosurgery",
+        "orthopedics",
+        "trauma_surgery",
+        "cardiothoracic",
+        "vascular",
+        "acetabular_surgery",
+        "plastic_surgery",
+        "obstetrics"
+      ],
+      "sources": [
+        { "type": "arkansas_doh_designated_trauma_centers_pdf", "access": "public", "as_of": "2025-01-24", "ref": "https://healthy.arkansas.gov/wp-content/uploads/Designated-Trauma-Centers-12425.pdf" }
+      ]
+    },
+    {
+      "hospital_id": "ar_washington_reg_fayetteville",
+      "name": "Washington Regional Medical Center",
+      "city": "Fayetteville",
+      "ems_agency": "Arkansas",
+      "trauma_level": 2,
+      "trauma_rotation": null,
+      "location": { "lat": 36.10980785908842,   "lon": -94.15949542144749 },
+      "capabilities": [
+        "er_24_7",
+        "facial_trauma",
+        "general_surgery",
+        "hand_surgery",
+        "neurosurgery",
+        "orthopedics",
+        "trauma_surgery",
+        "cardiothoracic",
+        "vascular",
+        "acetabular_surgery",
+        "plastic_surgery",
+        "obstetrics"
+      ],
+      "sources": [
+        { "type": "arkansas_doh_designated_trauma_centers_pdf", "access": "public", "as_of": "2025-01-24", "ref": "https://healthy.arkansas.gov/wp-content/uploads/Designated-Trauma-Centers-12425.pdf" }
+      ]
+    }
+  ]
+}

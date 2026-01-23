@@ -1,0 +1,178 @@
+{
+  "region": 6,
+  "state": "OK",
+  "description": "Oklahoma Trauma Region 6",
+  "hospitals": [
+        {
+      "hospital_id": "ok_region6_integris_canadian_valley",
+      "name": "INTEGRIS Canadian Valley Hospital",
+      "city": "Yukon",
+      "ems_agency": "INTEGRIS",
+      "trauma_level": 3,
+      "trauma_rotation": null,
+      "location": { "lat": 35.48505639791736,  "lon": -97.76325257545139 },
+      "capabilities": [
+        "er_24_7",
+        "general_surgery",
+        "orthopedics",
+        "obstetrics"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+            {
+      "hospital_id": "ok_region6_mercy_logan_county",
+      "name": "Mercy Hospital Logan County",
+      "city": "Guthrie",
+      "ems_agency": "Mercy",
+      "trauma_level": 4,
+      "trauma_rotation": null,
+      "location": { "lat": 35.876410420820854,  "lon": -97.46203804844531 },
+      "capabilities": [
+        "er_24_7"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+            {
+      "hospital_id": "ok_region6_norman_regional",
+      "name": "Norman Regional Hospital",
+      "city": "Norman",
+      "ems_agency": "Norman",
+      "trauma_level": 3,
+      "trauma_rotation": null,
+      "location": { "lat": 35.26011552277418,  "lon": -97.48870372149231 },
+      "capabilities": [
+        "er_24_7",
+        "facial_trauma",
+        "general_surgery",
+        "hand_surgery",
+        "neurosurgery",
+        "orthopedics",
+        "obstetrics"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+            {
+      "hospital_id": "ok_region6_norman_moore",
+      "name": "Norman Regional Moore",
+      "city": "Norman",
+      "ems_agency": "Norman",
+      "trauma_level": 3,
+      "trauma_rotation": null,
+      "location": { "lat": 35.33269061550307,  "lon": -97.49326094847395 },
+      "capabilities": [
+        "er_24_7"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+            {
+      "hospital_id": "ok_region6_norman_nine",
+      "name": "Norman Regional Nine",
+      "city": "Norman",
+      "ems_agency": "Norman",
+      "trauma_level": 3,
+      "trauma_rotation": null,
+      "location": { "lat": 35.187186625167634,  "lon": -97.40759261991602 },
+      "capabilities": [
+        "er_24_7"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+            {
+      "hospital_id": "ok_region6_ou_yukon",
+      "name": "OU Health ER & Urgent Care Yukon",
+      "city": "Yukon",
+      "ems_agency": "OU",
+      "trauma_level": null,
+      "trauma_rotation": null,
+      "location": { "lat": 35.473721443727264,  "lon": -97.74332909079502 },
+      "capabilities": [
+        "er_24_7"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+            {
+      "hospital_id": "ok_region6_prague_memorial",
+      "name": "Prague Regional Memorial Hospital",
+      "city": "Prague",
+      "ems_agency": "Prague",
+      "trauma_level": 4,
+      "trauma_rotation": null,
+      "location": { "lat": 35.49061099681774,  "lon": -96.68417667730141 },
+      "capabilities": [
+        "er_24_7"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+            {
+      "hospital_id": "ok_region6_purcell_municipal",
+      "name": "Purcell Municipal Hospital",
+      "city": "Purcell",
+      "ems_agency": "Purcell",
+      "trauma_level": 4,
+      "trauma_rotation": null,
+      "location": { "lat": 35.04071599875578,  "lon": -97.37299396013157 },
+      "capabilities": [
+        "er_24_7"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+            {
+      "hospital_id": "ok_region6_rural_wellness_stroud",
+      "name": "Rural Wellness Stroud Hospital",
+      "city": "Stroud",
+      "ems_agency": "Rural Wellness",
+      "trauma_level": 4,
+      "trauma_rotation": null,
+      "location": { "lat": 35.748463535862896,  "lon": -96.68314143125872 },
+      "capabilities": [
+        "er_24_7"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+            {
+      "hospital_id": "ok_region6_ssm_shawnee",
+      "name": "SSM Health St Anthony Hospital Shawnee",
+      "city": "Shawnee",
+      "ems_agency": "St Anthony",
+      "trauma_level": 4,
+      "trauma_rotation": null,
+      "location": { "lat": 35.363150454148375,  "lon": -96.93754618895052 },
+      "capabilities": [
+        "er_24_7",
+        "general_surgery",
+        "obstetrics"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    }
+  ]
+}

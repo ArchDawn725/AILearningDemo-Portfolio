@@ -1,0 +1,274 @@
+[
+  {
+    "rule_id": "P1_BURN_INHALATION_INJURY",
+    "priority": "P1",
+    "priority_rank": 1,
+    "population": "any",
+    "category": "Priority One Burns",
+    "criteria_text": "Inhalation injury",
+    "tags": ["burns", "mechanism"],
+
+    "severity": "high",
+    "frequency_weight": 3,
+
+    "minimum_hospital_capability_requirement":"Burn",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 16, "section": "Thermal Burn Patients" }
+  },
+    {
+    "rule_id": "P1_BURN_FACE_GENITAL_PERINEUM_MAJOR_JOINTS",
+    "priority": "P1",
+    "priority_rank": 1,
+    "population": "any",
+    "category": "Priority One Burns",
+    "criteria_text": "Significant burns that involve the face, genitalia, perineum, or major joints",
+    "tags": ["burns"],
+
+    "severity": "medium",
+    "frequency_weight": 2,
+
+    "minimum_hospital_capability_requirement":"Burn",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 16, "section": "Thermal Burn Patients" }
+  },
+    {
+    "rule_id": "P1_BURN_CIRCUMFERENTIAL_EXTREMITY",
+    "priority": "P1",
+    "priority_rank": 1,
+    "population": "any",
+    "category": "Priority One Burns",
+    "criteria_text": "Circumferential burns of an extremity",
+    "tags": ["burns"],
+
+    "severity": "medium",
+    "frequency_weight": 2,
+
+    "minimum_hospital_capability_requirement":"Burn",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 16, "section": "Thermal Burn Patients" }
+  },
+    {
+    "rule_id": "P1_BURN_SIGNIFICANT_ELECTRICAL",
+    "priority": "P1",
+    "priority_rank": 1,
+    "population": "any",
+    "category": "Priority One Burns",
+    "criteria_text": "Significant electrical burns",
+    "tags": ["burns", "mechanism"],
+
+    "severity": "high",
+    "frequency_weight": 2,
+
+    "minimum_hospital_capability_requirement":"Burn",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 16, "section": "Thermal Burn Patients" }
+  },
+    {
+    "rule_id": "P1_BURN_WITH_TRAUMA_BURN_PRIMARY_RISK",
+    "priority": "P1",
+    "priority_rank": 1,
+    "population": "any",
+    "category": "Priority One Burns",
+    "criteria_text": "Any patient with traumatic injuries, such as fractures, in which the burn injury poses the greatest risk of morbidity or mortality.  (If the trauma poses the greater immediate risk, then the patient should be stabilized in the nearest appropriate trauma facility before being transferred to the burn unit.)",
+    "tags": ["burns", "multisystem_injury"],
+
+    "severity": "critical",
+    "frequency_weight": 2,
+
+    "minimum_hospital_capability_requirement":"Burn",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 16, "section": "Thermal Burn Patients" }
+  },
+    {
+    "rule_id": "P1_BURN_PARTIAL_THICKNESS_GT_10_TBSA",
+    "priority": "P1",
+    "priority_rank": 1,
+    "population": "any",
+    "category": "Priority One Burns",
+    "criteria_text": "Partial thickness burns greater than 10% total body surface area",
+    "tags": ["burns"],
+
+    "severity": "medium",
+    "frequency_weight": 2,
+
+    "minimum_hospital_capability_requirement":"Burn",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 16, "section": "Thermal Burn Patients" }
+  },
+    {
+    "rule_id": "P1_BURN_FULL_THICKNESS_GT_5_TBSA",
+    "priority": "P1",
+    "priority_rank": 1,
+    "population": "any",
+    "category": "Priority One Burns",
+    "criteria_text": "Full thickness burns greater than 5% of total body surface area in any age group",
+    "tags": ["burns"],
+
+    "severity": "medium",
+    "frequency_weight": 2,
+
+    "minimum_hospital_capability_requirement":"Burn",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 16, "section": "Thermal Burn Patients" }
+  },
+    {
+    "rule_id": "P1_BURN_SIGNIFICANT_HAND_OR_FOOT",
+    "priority": "P1",
+    "priority_rank": 1,
+    "population": "any",
+    "category": "Priority One Burns",
+    "criteria_text": "Significant burn injury to the hands or feet",
+    "tags": ["burns", "hand"],
+
+    "severity": "medium",
+    "frequency_weight": 2,
+
+    "minimum_hospital_capability_requirement":"Burn",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 16, "section": "Thermal Burn Patients" }
+  },
+    {
+    "rule_id": "P2_BURN_PARTIAL_THICKNESS_LT_10_TBSA",
+    "priority": "P2",
+    "priority_rank": 2,
+    "population": "any",
+    "category": "Priority Two Burns",
+    "criteria_text": "Partial thickness burns under 10% of total body surface area",
+    "tags": ["burns"],
+
+    "severity": "medium",
+    "frequency_weight": 2,
+
+    "minimum_hospital_capability_requirement":"Burn",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 16, "section": "Thermal Burn Patients" }
+  },
+    {
+    "rule_id": "P2_BURN_FULL_THICKNESS_LT_5_TBSA",
+    "priority": "P2",
+    "priority_rank": 2,
+    "population": "any",
+    "category": "Priority Two Burns",
+    "criteria_text": "Full thickness burns under 5% of total body surface area",
+    "tags": ["burns"],
+
+    "severity": "medium",
+    "frequency_weight": 2,
+
+    "minimum_hospital_capability_requirement":"Burn",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 16, "section": "Thermal Burn Patients" }
+  },
+    {
+    "rule_id": "P2_BURN_LIGHTNING_INJURY",
+    "priority": "P2",
+    "priority_rank": 2,
+    "population": "any",
+    "category": "Priority Two Burns",
+    "criteria_text": "Lightning injuries",
+    "tags": ["burns", "mechanism"],
+
+    "severity": "high",
+    "frequency_weight": 2,
+
+    "minimum_hospital_capability_requirement":"Burn",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 16, "section": "Thermal Burn Patients" }
+  },
+    {
+    "rule_id": "P2_BURN_SIGNIFICANT_CHEMICAL",
+    "priority": "P2",
+    "priority_rank": 2,
+    "population": "any",
+    "category": "Priority Two Burns",
+    "criteria_text": "Significant chemical burns (burns with serious threat of functional or cosmetic impairment)",
+    "tags": ["burns", "mechanism"],
+
+    "severity": "high",
+    "frequency_weight": 2,
+
+    "minimum_hospital_capability_requirement":"Burn",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 16, "section": "Thermal Burn Patients" }
+  },
+    {
+    "rule_id": "P2_BURN_COMPLICATING_PREEXISTING_MEDICAL",
+    "priority": "P2",
+    "priority_rank": 2,
+    "population": "any",
+    "category": "Priority Two Burns",
+    "criteria_text": "Significant pre-existing medical disorders that would complicate management or affect mortality",
+    "tags": ["burns", "medical"],
+
+    "severity": "low",
+    "frequency_weight": 1,
+
+    "minimum_hospital_capability_requirement":"Burn",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 16, "section": "Thermal Burn Patients" }
+  },
+    {
+    "rule_id": "P2_BURN_MODERATE_HAND_OR_FOOT",
+    "priority": "P2",
+    "priority_rank": 2,
+    "population": "any",
+    "category": "Priority Two Burns",
+    "criteria_text": "Moderate burn injury to hands or feet",
+    "tags": ["burns", "hand"],
+
+    "severity": "medium",
+    "frequency_weight": 3,
+
+    "minimum_hospital_capability_requirement":"Burn",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 16, "section": "Thermal Burn Patients" }
+  },
+    {
+    "rule_id": "P2_BURN_SPECIAL_SOCIAL_OR_REHAB_NEEDS",
+    "priority": "P2",
+    "priority_rank": 2,
+    "population": "any",
+    "category": "Priority Two Burns",
+    "criteria_text": "Burn injuries in patients who require special social, emotional, and/or long term rehabilitative support, including cases involving suspected child abuse",
+    "tags": ["burns"],
+
+    "severity": "low",
+    "frequency_weight": 1,
+
+    "minimum_hospital_capability_requirement":"Burn",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 16, "section": "Thermal Burn Patients" }
+  },
+    {
+    "rule_id": "P3_BURN_ALL_OTHER_CASES",
+    "priority": "P3",
+    "priority_rank": 3,
+    "population": "any",
+    "category": "Priority Three Burns",
+    "criteria_text": "All burn injuries not covered in above discussion",
+    "tags": ["burns"],
+
+    "severity": "medium",
+    "frequency_weight": 3,
+
+    "minimum_hospital_capability_requirement":"Burn",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 17, "section": "Thermal Burn Patients" }
+  }
+]

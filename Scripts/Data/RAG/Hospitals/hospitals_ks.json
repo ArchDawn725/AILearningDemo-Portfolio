@@ -1,0 +1,59 @@
+{
+  "state": "KS",
+  "description": "Out-of-state hospitals: Kansas",
+  "hospitals": [
+        {
+      "hospital_id": "ks_via_christi",
+      "name": "Ascension Via Christi – St. Francis",
+      "city": "Wichita",
+      "ems_agency": "St. Francis",
+      "trauma_level": 1,
+      "trauma_rotation": null,
+      "location": { "lat": 37.69952144785119, "lon": -97.33251656314908 },
+      "capabilities": [
+        "er_24_7",
+        "facial_trauma",
+        "general_surgery",
+        "hand_surgery",
+        "neurosurgery",
+        "orthopedics",
+        "trauma_surgery",
+        "cardiothoracic",
+        "vascular",
+        "acetabular_surgery",
+        "plastic_surgery",
+        "obstetrics"
+      ],
+      "sources": [
+       { "type": "kdhe_trauma_center_designation_map", "access": "public", "as_of": "2025-12-23" }
+      ]
+    },
+       {
+      "hospital_id": "ks_wesley_med",
+      "name": "Wesley Medical Center",
+      "city": "Wichita",
+      "ems_agency": "Wesley",
+      "trauma_level": 1,
+      "trauma_rotation": null,
+      "location": { "lat": 37.69490418556908, "lon": -97.29865534747634 },
+      "capabilities": [
+        "er_24_7",
+        "facial_trauma",
+        "general_surgery",
+        "hand_surgery",
+        "neurosurgery",
+        "orthopedics",
+        "trauma_surgery",
+        "cardiothoracic",
+        "vascular",
+        "acetabular_surgery",
+        "plastic_surgery",
+        "obstetrics",
+        "pediatric"
+      ],
+      "sources": [
+       { "type": "kdhe_trauma_center_designation_map", "access": "public", "as_of": "2025-12-23" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,206 @@
+[
+  {
+    "rule_id": "P3_ADULT_CNS_GCS_14_15_WITH_NORMAL_CT",
+    "priority": "P3",
+    "priority_rank": 3,
+    "population": "adult",
+    "category": "Head & CNS",
+    "criteria_text": "Head Injury GCS 14 – 15 plus normal CT brain",
+    "tags": ["neuro"],
+
+    "severity": "critical",
+    "frequency_weight": 4,
+
+    "minimum_hospital_capability_requirement":"Neurosurgery",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 12, "section": "Priority Three adult" }
+  },
+    {
+    "rule_id": "P3_ADULT_MSK_CLOSED_FX_NO_ANGULATION_OR_NVC_COMPROMISE",
+    "priority": "P3",
+    "priority_rank": 3,
+    "population": "adult",
+    "category": "Orthopedic",
+    "criteria_text": "Closed fractures without significant angulations, or neurovascular compromise",
+    "tags": ["skeletal"],
+
+    "severity": "critical",
+    "frequency_weight": 5,
+
+    "minimum_hospital_capability_requirement":"Orthopedics",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 12, "section": "Priority Three adult" }
+  },
+    {
+    "rule_id": "P3_ADULT_MSK_PROXIMAL_HUMERUS_FX",
+    "priority": "P3",
+    "priority_rank": 3,
+    "population": "adult",
+    "category": "Orthopedic",
+    "criteria_text": "Proximal humerus fractures",
+    "tags": ["skeletal"],
+
+    "severity": "high",
+    "frequency_weight": 3,
+
+    "minimum_hospital_capability_requirement":"Orthopedics",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 12, "section": "Priority Three adult" }
+  },
+    {
+    "rule_id": "P3_ADULT_MSK_ANKLE_OR_WRIST_INJURIES",
+    "priority": "P3",
+    "priority_rank": 3,
+    "population": "adult",
+    "category": "Orthopedic",
+    "criteria_text": "Ankle/wrist injuries",
+    "tags": ["skeletal", "hand"],
+
+    "severity": "high",
+    "frequency_weight": 3,
+
+    "minimum_hospital_capability_requirement":"Hand",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 12, "section": "Priority Three adult" }
+  },
+    {
+    "rule_id": "P3_ADULT_HAND_UNSTABLE_FINGER_JOINTS",
+    "priority": "P3",
+    "priority_rank": 3,
+    "population": "adult",
+    "category": "Orthopedic",
+    "criteria_text": "Unstable finger joints",
+    "tags": ["hand"],
+
+    "severity": "medium",
+    "frequency_weight": 2,
+
+    "minimum_hospital_capability_requirement":"Hand",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 12, "section": "Priority Three adult" }
+  },
+    {
+    "rule_id": "P3_ADULT_MSK_SAME_LEVEL_FALL_WITH_EXTREMITY_OR_HIP_FX",
+    "priority": "P3",
+    "priority_rank": 3,
+    "population": "adult",
+    "category": "Orthopedic",
+    "criteria_text": "Same level fall with extremity or hip fracture",
+    "tags": ["skeletal", "mechanism"],
+
+    "severity": "high",
+    "frequency_weight": 5,
+
+    "minimum_hospital_capability_requirement":"Orthopedics",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 12, "section": "Priority Three adult" }
+  },
+    {
+    "rule_id": "P3_ADULT_BURN_NOT_MEETING_ABA_REFERRAL_CRITERIA",
+    "priority": "P3",
+    "priority_rank": 3,
+    "population": "adult",
+    "category": "Burns",
+    "criteria_text": "Not meeting American Burn Association Burn Unit referral criteria",
+    "tags": ["burns"],
+
+    "severity": "low",
+    "frequency_weight": 1,
+
+    "minimum_hospital_capability_requirement":"Burn",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 12, "section": "Priority Three adult" }
+  },
+    {
+    "rule_id": "P3_ADULT_COMORBIDITY_AGE_GT_55",
+    "priority": "P3",
+    "priority_rank": 3,
+    "population": "adult",
+    "category": "Comorbidity Considerations",
+    "criteria_text": "Age >55",
+    "tags": ["medical"],
+
+    "severity": "medium",
+    "frequency_weight": 3,
+
+    "minimum_hospital_capability_requirement":"General Surgery",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 12, "section": "Priority Three adult" }
+  },
+    {
+    "rule_id": "P3_ADULT_COMORBIDITY_CHRONIC_DISEASE",
+    "priority": "P3",
+    "priority_rank": 3,
+    "population": "adult",
+    "category": "Comorbidity Considerations",
+    "criteria_text": "Known cardiac, respiratory or metabolic disease",
+    "tags": ["medical"],
+
+    "severity": "low",
+    "frequency_weight": 1,
+
+    "minimum_hospital_capability_requirement":"General Surgery",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 12, "section": "Priority Three adult" }
+  },
+    {
+    "rule_id": "P3_ADULT_COMORBIDITY_PREGNANCY_GT_20_WEEKS",
+    "priority": "P3",
+    "priority_rank": 3,
+    "population": "adult",
+    "category": "Comorbidity Considerations",
+    "criteria_text": "Pregnancy >20 weeks",
+    "tags": ["obstetric"],
+
+    "severity": "medium",
+    "frequency_weight": 2,
+
+    "minimum_hospital_capability_requirement":"General Surgery",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 12, "section": "Priority Three adult" }
+  },
+    {
+    "rule_id": "P3_ADULT_COMORBIDITY_IMMUNOSUPPRESSION",
+    "priority": "P3",
+    "priority_rank": 3,
+    "population": "adult",
+    "category": "Comorbidity Considerations",
+    "criteria_text": "Immunosuppression",
+    "tags": ["medical"],
+
+    "severity": "low",
+    "frequency_weight": 1,
+
+    "minimum_hospital_capability_requirement":"General Surgery",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 12, "section": "Priority Three adult" }
+  },
+    {
+    "rule_id": "P3_ADULT_COMORBIDITY_ANTICOAG_OR_BLEEDING_DISORDER",
+    "priority": "P3",
+    "priority_rank": 3,
+    "population": "adult",
+    "category": "Comorbidity Considerations",
+    "criteria_text": "Bleeding disorder or anticoagulants",
+    "tags": ["medical"],
+
+    "severity": "high",
+    "frequency_weight": 3,
+
+    "minimum_hospital_capability_requirement":"General Surgery",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 12, "section": "Priority Three adult" }
+  }
+]

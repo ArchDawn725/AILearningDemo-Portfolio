@@ -1,0 +1,325 @@
+[
+  {
+    "rule_id": "P1_HAND_COMPLETE_OR_NEAR_HAND_AMPUTATION",
+    "priority": "P1",
+    "priority_rank": 1,
+    "population": "any",
+    "category": "Priority One Hand",
+    "criteria_text": "Complete or near-complete amputation of a hand resulting in disruption of the vascular supply to the hand",
+    "tags": ["hand"],
+
+    "severity": "high",
+    "frequency_weight": 1,
+
+    "minimum_hospital_capability_requirement":"Hand",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 19, "section": "Hand Injury Patients" }
+  },
+    {
+    "rule_id": "P1_HAND_SEVERE_CRUSH_DEGLOVING_MANGLED",
+    "priority": "P1",
+    "priority_rank": 1,
+    "population": "any",
+    "category": "Priority One Hand",
+    "criteria_text": "A severely crushed, degloved or mangled hand",
+    "tags": ["hand"],
+
+    "severity": "high",
+    "frequency_weight": 1,
+
+    "minimum_hospital_capability_requirement":"Hand",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 19, "section": "Hand Injury Patients" }
+  },
+    {
+    "rule_id": "P1_HAND_HIGH_PRESSURE_INJECTION_INJURY",
+    "priority": "P1",
+    "priority_rank": 1,
+    "population": "any",
+    "category": "Priority One Hand",
+    "criteria_text": "High pressure injection injury",
+    "tags": ["hand"],
+
+    "severity": "high",
+    "frequency_weight": 4,
+
+    "minimum_hospital_capability_requirement":"Hand",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 19, "section": "Hand Injury Patients" }
+  },
+    {
+    "rule_id": "P1_HAND_COMPARTMENT_SYNDROME_HAND_OR_FOREARM",
+    "priority": "P1",
+    "priority_rank": 1,
+    "population": "any",
+    "category": "Priority One Hand",
+    "criteria_text": "Compartment syndrome in hand or forearm (refer to orthopedic surgeon)",
+    "tags": ["hand", "skeletal"],
+
+    "severity": "high",
+    "frequency_weight": 2,
+
+    "minimum_hospital_capability_requirement":"Hand",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 19, "section": "Hand Injury Patients" }
+  },
+    {
+    "rule_id": "P1_HAND_DISTAL_TO_ELBOW_VASCULAR_INJURY",
+    "priority": "P1",
+    "priority_rank": 1,
+    "population": "any",
+    "category": "Priority One Hand",
+    "criteria_text": "A vascular injury distal to the elbow",
+    "tags": ["hand"],
+
+    "severity": "critical",
+    "frequency_weight": 3,
+
+    "minimum_hospital_capability_requirement":"Hand",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 19, "section": "Hand Injury Patients" }
+  },
+    {
+    "rule_id": "P2_HAND_MODERATE_CRUSH_INJURY",
+    "priority": "P2",
+    "priority_rank": 2,
+    "population": "any",
+    "category": "Priority Two Hand",
+    "criteria_text": "Moderate crush injuries",
+    "tags": ["hand"],
+
+    "severity": "high",
+    "frequency_weight": 2,
+
+    "minimum_hospital_capability_requirement":"Hand",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 19, "section": "Hand Injury Patients" }
+  },
+      {
+    "rule_id": "P2_HAND_OPEN_CARPAL_METACARPAL_OR_PROXIMAL_DIGIT_FRACTURES",
+    "priority": "P2",
+    "priority_rank": 2,
+    "population": "any",
+    "category": "Priority Two Hand",
+    "criteria_text": "Open fractures of carpals or metacarpals, proximal digits",
+    "tags": ["hand"],
+
+    "severity": "high",
+    "frequency_weight": 4,
+
+    "minimum_hospital_capability_requirement":"Hand",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 19, "section": "Hand Injury Patients" }
+  },
+      {
+    "rule_id": "P2_HAND_MULTIPLE_ANGULATED_OR_DISPLACED_FRACTURES_GT30",
+    "priority": "P2",
+    "priority_rank": 2,
+    "population": "any",
+    "category": "Priority Two Hand",
+    "criteria_text": "Multiple angulated and/or displaced fractures or dislocations >30º",
+    "tags": ["hand"],
+
+    "severity": "medium",
+    "frequency_weight": 1,
+
+    "minimum_hospital_capability_requirement":"Hand",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 19, "section": "Hand Injury Patients" }
+  },
+      {
+    "rule_id": "P2_HAND_WRIST_DISLOCATION",
+    "priority": "P2",
+    "priority_rank": 2,
+    "population": "any",
+    "category": "Priority Two Hand",
+    "criteria_text": "Wrist dislocation",
+    "tags": ["hand"],
+
+    "severity": "medium",
+    "frequency_weight": 1,
+
+    "minimum_hospital_capability_requirement":"Hand",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 19, "section": "Hand Injury Patients" }
+  },
+      {
+    "rule_id": "P2_HAND_DEEP_SPACE_INFECTION_TENOSYNOVITIS",
+    "priority": "P2",
+    "priority_rank": 2,
+    "population": "any",
+    "category": "Priority Two Hand",
+    "criteria_text": "Deep space infections of the hand, such as suppurative flexor tenosynovitis",
+    "tags": ["hand", "medical"],
+
+    "severity": "critical",
+    "frequency_weight": 2,
+
+    "minimum_hospital_capability_requirement":"Hand",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 19, "section": "Hand Injury Patients" }
+  },
+      {
+    "rule_id": "P2_HAND_DISTAL_NERVE_OR_TENDON_INJURY",
+    "priority": "P2",
+    "priority_rank": 2,
+    "population": "any",
+    "category": "Priority Two Hand",
+    "criteria_text": "Nerve or tendon injury distal to the elbow (consider P3 depending on severity)",
+    "tags": ["hand"],
+
+    "severity": "high",
+    "frequency_weight": 4,
+
+    "minimum_hospital_capability_requirement":"Hand",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 19, "section": "Hand Injury Patients" }
+  },
+      {
+    "rule_id": "P3_HAND_PHALANGE_DISLOCATION_LT30",
+    "priority": "P3",
+    "priority_rank": 3,
+    "population": "any",
+    "category": "Priority Three Hand",
+    "criteria_text": "1-2 phalanges dislocated <30°",
+    "tags": ["hand"],
+
+    "severity": "medium",
+    "frequency_weight": 1,
+
+    "minimum_hospital_capability_requirement":"Hand",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 19, "section": "Hand Injury Patients" }
+  },
+        {
+    "rule_id": "P3_HAND_FLEXOR_OR_EXTENSOR_TENDON_LACERATION",
+    "priority": "P3",
+    "priority_rank": 3,
+    "population": "any",
+    "category": "Priority Three Hand",
+    "criteria_text": "Flexor/extensor tendon lacerations and disruptions",
+    "tags": ["hand"],
+
+    "severity": "medium",
+    "frequency_weight": 5,
+
+    "minimum_hospital_capability_requirement":"Hand",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 19, "section": "Hand Injury Patients" }
+  },
+        {
+    "rule_id": "P3_HAND_COLLATERAL_LIGAMENT_OR_UNSTABLE_FINGER_JOINT",
+    "priority": "P3",
+    "priority_rank": 3,
+    "population": "any",
+    "category": "Priority Three Hand",
+    "criteria_text": "Collateral ligament injuries/unstable finger joint",
+    "tags": ["hand"],
+
+    "severity": "medium",
+    "frequency_weight": 3,
+
+    "minimum_hospital_capability_requirement":"Hand",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 19, "section": "Hand Injury Patients" }
+  },
+        {
+    "rule_id": "P3_HAND_ISOLATED_LACERATION_DELAYED_CLOSURE",
+    "priority": "P3",
+    "priority_rank": 3,
+    "population": "any",
+    "category": "Priority Three Hand",
+    "criteria_text": "Isolated laceration requiring delayed closure",
+    "tags": ["hand"],
+
+    "severity": "medium",
+    "frequency_weight": 5,
+
+    "minimum_hospital_capability_requirement":"Hand",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 19, "section": "Hand Injury Patients" }
+  },
+        {
+    "rule_id": "P3_HAND_ISOLATED_NERVE_INJURY_WRIST_HAND_DIGITS",
+    "priority": "P3",
+    "priority_rank": 3,
+    "population": "any",
+    "category": "Priority Three Hand",
+    "criteria_text": "Isolated [closed or open] nerve injuries to the wrist, hand or digits",
+    "tags": ["hand"],
+
+    "severity": "medium",
+    "frequency_weight": 4,
+
+    "minimum_hospital_capability_requirement":"Hand",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 19, "section": "Hand Injury Patients" }
+  },
+        {
+    "rule_id": "P3_HAND_CLOSED_ISOLATED_CARPAL_FRACTURE",
+    "priority": "P3",
+    "priority_rank": 3,
+    "population": "any",
+    "category": "Priority Three Hand",
+    "criteria_text": "Closed, isolated carpal bone fractures",
+    "tags": ["hand"],
+
+    "severity": "medium",
+    "frequency_weight": 4,
+
+    "minimum_hospital_capability_requirement":"Hand",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 19, "section": "Hand Injury Patients" }
+  },
+        {
+    "rule_id": "P3_HAND_IP_JOINT_DISLOCATION_REDUCED_ED",
+    "priority": "P3",
+    "priority_rank": 3,
+    "population": "any",
+    "category": "Priority Three Hand",
+    "criteria_text": "Dislocations of IP joints reduced in the ED",
+    "tags": ["hand"],
+
+    "severity": "low",
+    "frequency_weight": 3,
+
+    "minimum_hospital_capability_requirement":"Hand",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 19, "section": "Hand Injury Patients" }
+  },
+        {
+    "rule_id": "P3_HAND_CLOSED_SIMPLE_HAND_FRACTURE",
+    "priority": "P3",
+    "priority_rank": 3,
+    "population": "any",
+    "category": "Priority Three Hand",
+    "criteria_text": "Any closed, simple hand fracture",
+    "tags": ["hand"],
+
+    "severity": "medium",
+    "frequency_weight": 3,
+
+    "minimum_hospital_capability_requirement":"Hand",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 19, "section": "Hand Injury Patients" }
+  }
+]

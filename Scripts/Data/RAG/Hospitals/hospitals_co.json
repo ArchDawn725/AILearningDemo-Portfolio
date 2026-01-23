@@ -1,0 +1,58 @@
+{
+  "state": "CO",
+  "description": "Out-of-state hospitals: Colorado",
+  "hospitals": [
+        {
+      "hospital_id": "co_uchealth_parkview_pueblo",
+      "name": "UCHealth Parkview Medical Center",
+      "city": "Pueblo",
+      "ems_agency": "Colorado",
+      "trauma_level": 2,
+      "trauma_rotation": null,
+      "location": { "lat": 38.28272847546431,  "lon": -104.61283082827133 },
+      "capabilities": [
+        "er_24_7",
+        "facial_trauma",
+        "general_surgery",
+        "hand_surgery",
+        "neurosurgery",
+        "orthopedics",
+        "trauma_surgery",
+        "cardiothoracic",
+        "vascular",
+        "acetabular_surgery",
+        "plastic_surgery",
+        "obstetrics"
+      ],
+      "sources": [
+        { "type": "cdphe_designated_trauma_facilities", "access": "public", "as_of": "2025-12-23" }
+      ]
+    },
+            {
+      "hospital_id": "co_uchealth_central_colorado_springs",
+      "name": "UCHealth Memorial Hospital Central",
+      "city": "Colorado Springs",
+      "ems_agency": "Colorado",
+      "trauma_level": 1,
+      "trauma_rotation": null,
+      "location": { "lat": 38.85949359394989,  "lon": -104.79652406404007 },
+      "capabilities": [
+        "er_24_7",
+        "facial_trauma",
+        "general_surgery",
+        "hand_surgery",
+        "neurosurgery",
+        "orthopedics",
+        "trauma_surgery",
+        "cardiothoracic",
+        "vascular",
+        "acetabular_surgery",
+        "plastic_surgery",
+        "obstetrics"
+      ],
+      "sources": [
+        { "type": "cdphe_designated_trauma_facilities", "access": "public", "as_of": "2025-12-23" }
+      ]
+    }
+  ]
+}

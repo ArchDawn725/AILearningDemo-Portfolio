@@ -1,0 +1,33 @@
+{
+  "state": "LA",
+  "description": "Out-of-state hospitals: Louisiana",
+  "hospitals": [
+        {
+      "hospital_id": "la_ochsner_lsu_shreveport",
+      "name": "Ochsner LSU Health Shreveport",
+      "city": "Shreveport",
+      "ems_agency": "Louisiana",
+      "trauma_level": 1,
+      "trauma_rotation": null,
+      "location": { "lat": 32.48140815387898,  "lon": -93.76095725358341 },
+      "capabilities": [
+        "er_24_7",
+        "facial_trauma",
+        "general_surgery",
+        "hand_surgery",
+        "neurosurgery",
+        "orthopedics",
+        "trauma_surgery",
+        "cardiothoracic",
+        "vascular",
+        "acetabular_surgery",
+        "plastic_surgery",
+        "obstetrics",
+        "pediatric"
+      ],
+      "sources": [
+       { "type": "lern_state_designated_trauma_centers", "access": "public", "as_of": "2025-10-31" }
+      ]
+    }
+  ]
+}

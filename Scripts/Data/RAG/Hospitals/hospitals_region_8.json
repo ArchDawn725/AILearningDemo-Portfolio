@@ -1,0 +1,267 @@
+{
+  "region": 8,
+  "state": "OK",
+  "description": "Oklahoma Trauma Region 8",
+  "hospitals": [
+        {
+      "hospital_id": "ok_region8_community_south",
+      "name": "Community Hospital South",
+      "city": "Oklahoma City",
+      "ems_agency": "Community",
+      "trauma_level": 4,
+      "trauma_rotation": null,
+      "location": { "lat": 35.375543, "lon": -97.5705919 },
+      "capabilities": [
+        "er_24_7",
+        "general_surgery",
+        "orthopedics"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+            {
+      "hospital_id": "ok_region8_integris_baptist",
+      "name": "INTEGRIS Baptist Medical Center",
+      "city": "Oklahoma City",
+      "ems_agency": "INTEGRIS",
+      "trauma_level": 2,
+      "trauma_rotation": { "group": "okc_hand", "rule": "scheduled" },
+      "location": { "lat": 35.5290341, "lon": -97.5764435 },
+      "capabilities": [
+        "er_24_7",
+        "facial_trauma",
+        "general_surgery",
+        "hand_surgery",
+        "neurosurgery",
+        "burn",
+        "orthopedics",
+        "trauma_surgery",
+        "cardiothoracic",
+        "vascular",
+        "acetabular_surgery",
+        "plastic_surgery",
+        "bariatric",
+        "obstetrics"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+            {
+      "hospital_id": "ok_region8_integris_portland",
+      "name": "INTEGRIS Baptist Portland Avenue",
+      "city": "Oklahoma City",
+      "ems_agency": "INTEGRIS",
+      "trauma_level": 3,
+      "trauma_rotation": null,
+      "location": { "lat": 35.5261076, "lon": -97.5849946 },
+      "capabilities": [
+        "er_24_7",
+        "general_surgery",
+        "orthopedics"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+            {
+      "hospital_id": "ok_region8_integris_community",
+      "name": "INTEGRIS Community Hospital",
+      "city": "Oklahoma City",
+      "ems_agency": "INTEGRIS",
+      "trauma_level": 4,
+      "trauma_rotation": null,
+      "location": { "lat": 35.5652433, "lon": -97.6568289 },
+      "capabilities": [
+        "er_24_7"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+            {
+      "hospital_id": "ok_region8_integris_edmond",
+      "name": "INTEGRIS Health Edmond",
+      "city": "Edmond",
+      "ems_agency": "INTEGRIS",
+      "trauma_level": 3,
+      "trauma_rotation": null,
+      "location": { "lat": 35.6444304, "lon": -97.4183639 },
+      "capabilities": [
+        "er_24_7",
+        "general_surgery",
+        "orthopedics",
+        "obstetrics"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+            {
+      "hospital_id": "ok_region8_integris_southwest",
+      "name": "INTEGRIS Southwest Medical Center",
+      "city": "Oklahoma City",
+      "ems_agency": "INTEGRIS",
+      "trauma_level": 3,
+      "trauma_rotation": { "group": "okc_hand", "rule": "scheduled" },
+      "location": { "lat": 35.4221999, "lon": -97.5334399 },
+      "capabilities": [
+        "er_24_7",
+        "general_surgery",
+        "hand_surgery",
+        "orthopedics",
+        "obstetrics"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+        {
+      "hospital_id": "ok_region8_mcbride_orthopedic",
+      "name": "McBride Orthopedic Hospital",
+      "city": "Oklahoma City",
+      "ems_agency": "McBride",
+      "trauma_level": 4,
+      "trauma_rotation": null,
+      "location": { "lat": 35.5674226, "lon": -97.5118644 },
+      "capabilities": [
+        "er_24_7",
+        "orthopedics"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+            {
+      "hospital_id": "ok_region8_mercy_okc",
+      "name": "Mercy Hospital Oklahoma City",
+      "city": "Oklahoma City",
+      "ems_agency": "Mercy",
+      "trauma_level": 3,
+      "trauma_rotation": { "group": "okc_hand", "rule": "scheduled" },
+      "location": { "lat": 35.6059708, "lon": -97.5990539 },
+      "capabilities": [
+        "er_24_7",
+        "general_surgery",
+        "hand_surgery",
+        "orthopedics",
+        "neurosurgery",
+        "obstetrics"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+            {
+      "hospital_id": "ok_region8_oklahoma_er_okc",
+      "name": "Oklahoma ER & Hospital",
+      "city": "Oklahoma City",
+      "ems_agency": "Oklahoma",
+      "trauma_level": 4,
+      "trauma_rotation": null,
+      "location": { "lat": 35.6241991, "lon": -97.5502142 },
+      "capabilities": [
+        "er_24_7"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+        {
+      "hospital_id": "ok_region8_ou_health_okc",
+      "name": "OU Health",
+      "city": "Oklahoma City",
+      "ems_agency": "OU",
+      "trauma_level": 1,
+      "trauma_rotation": { "group": "okc_hand", "rule": "scheduled" },
+      "location": { "lat": 35.481287, "lon": -97.501082 },
+      "capabilities": [
+        "er_24_7",
+        "facial_trauma",
+        "general_surgery",
+        "hand_surgery",
+        "neurosurgery",
+        "ophthalmology",
+        "orthopedics",
+        "trauma_surgery",
+        "cardiothoracic",
+        "vascular",
+        "pediatric",
+        "acetabular_surgery",
+        "plastic_surgery",
+        "obstetrics"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+            {
+      "hospital_id": "ok_region8_ou_edmond",
+      "name": "OU Health Edmond",
+      "city": "Edmond",
+      "ems_agency": "OU",
+      "trauma_level": 4,
+      "trauma_rotation": null,
+      "location": { "lat": 35.6546113, "lon": -97.4616464 },
+      "capabilities": [
+        "er_24_7",
+        "general_surgery",
+        "obstetrics"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+            {
+      "hospital_id": "ok_region8_ssm_midwest",
+      "name": "SSM Health St Anthony Hospital Midwest",
+      "city": "Midwest City",
+      "ems_agency": "St Anthony",
+      "trauma_level": 3,
+      "trauma_rotation": null,
+      "location": { "lat": 35.467113, "lon": -97.393789 },
+      "capabilities": [
+        "er_24_7",
+        "general_surgery",
+        "orthopedics"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+            {
+      "hospital_id": "ok_region8_ssm_okc",
+      "name": "SSM Health St Anthony OKC",
+      "city": "Oklahoma City",
+      "ems_agency": "St Anthony",
+      "trauma_level": 3,
+      "trauma_rotation": { "group": "okc_hand", "rule": "scheduled" },
+      "location": { "lat": 35.478152, "lon": -97.522770 },
+      "capabilities": [
+        "er_24_7",
+        "general_surgery",
+        "hand_surgery",
+        "orthopedics",
+        "neurosurgery",
+        "obstetrics"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    }
+  ]
+}

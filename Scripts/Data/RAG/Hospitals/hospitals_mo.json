@@ -1,0 +1,52 @@
+{
+  "state": "MO",
+  "description": "Out-of-state hospitals: Missouri",
+  "hospitals": [
+            {
+      "hospital_id": "mo_freeman_health_joplin",
+      "name": "Freeman Health System",
+      "city": "Joplin",
+      "ems_agency": "Freeman",
+      "trauma_level": 2,
+      "trauma_rotation": null,
+      "location": { "lat": 37.052214525034145,   "lon": -94.52749300724014 },
+      "capabilities": [
+        "er_24_7",
+        "facial_trauma",
+        "general_surgery",
+        "neurosurgery",
+        "orthopedics",
+        "trauma_surgery",
+        "cardiothoracic",
+        "vascular",
+        "obstetrics"
+      ],
+      "sources": [
+       { "type": "mo_dhss_level_ii_trauma_centers_pdf", "access": "public", "as_of": "2025-12-23", "ref": "https://health.mo.gov/living/healthcondiseases/chronic/tcdsystem/pdf/LevelIITraumaCenters.pdf" }
+      ]
+    },
+            {
+      "hospital_id": "mo_mercy_joplin",
+      "name": "Mercy Hospital Joplin",
+      "city": "joplin",
+      "ems_agency": "Mercy",
+      "trauma_level": 2,
+      "trauma_rotation": null,
+      "location": { "lat": 37.03699362182466,   "lon": -94.50920336187566 },
+      "capabilities": [
+        "er_24_7",
+        "facial_trauma",
+        "general_surgery",
+        "neurosurgery",
+        "orthopedics",
+        "trauma_surgery",
+        "cardiothoracic",
+        "vascular",
+        "obstetrics"
+      ],
+      "sources": [
+       { "type": "mo_dhss_level_ii_trauma_centers_pdf", "access": "public", "as_of": "2025-12-23", "ref": "https://health.mo.gov/living/healthcondiseases/chronic/tcdsystem/pdf/LevelIITraumaCenters.pdf" }
+      ]
+    }
+  ]
+}

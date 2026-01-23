@@ -1,0 +1,236 @@
+{
+  "state": "TX",
+  "description": "Out-of-state hospitals: Texas",
+  "hospitals": [
+        {
+      "hospital_id": "tx_christus_texarkana",
+      "name": "CHRISTUS St. Michael Health System",
+      "city": "Texarkana",
+      "ems_agency": "Texarkana County",
+      "trauma_level": 3,
+      "trauma_rotation": null,
+      "location": { "lat": 33.446307009407455,  "lon": -94.07366649941616 },
+      "capabilities": [
+        "er_24_7",
+        "general_surgery",
+        "orthopedics",
+        "obstetrics"
+      ],
+      "sources": [
+       { "type": "texas_dshs_trauma_facilities", "access": "public", "as_of": "2025-12-23", "ref": "https://www.dshs.texas.gov/dshs-ems-trauma-systems/trauma-system-development/texas-trauma-facilities" }
+      ]
+    },
+            {
+      "hospital_id": "tx_paris_regional",
+      "name": "Paris Regional Medical Center",
+      "city": "Paris",
+      "ems_agency": "Paris",
+      "trauma_level": 3,
+      "trauma_rotation": null,
+      "location": { "lat": 33.68899009817425,  "lon": -95.54815358876608 },
+      "capabilities": [
+        "er_24_7",
+        "general_surgery",
+        "neurosurgery",
+        "orthopedics",
+        "obstetrics"
+      ],
+      "sources": [
+       { "type": "texas_dshs_trauma_facilities", "access": "public", "as_of": "2025-12-23", "ref": "https://www.dshs.texas.gov/dshs-ems-trauma-systems/trauma-system-development/texas-trauma-facilities" }
+      ]
+    },
+            {
+      "hospital_id": "tx_ut_health_tyler",
+      "name": "UT East Texas Tyler Regional Hospital",
+      "city": "Tyler",
+      "ems_agency": "Texas",
+      "trauma_level": 1,
+      "trauma_rotation": null,
+      "location": { "lat": 32.33759519173572, "lon": -95.2918870314314 },
+      "capabilities": [
+        "er_24_7",
+        "facial_trauma",
+        "general_surgery",
+        "hand_surgery",
+        "neurosurgery",
+        "orthopedics",
+        "trauma_surgery",
+        "cardiothoracic",
+        "vascular",
+        "acetabular_surgery",
+        "plastic_surgery",
+        "obstetrics"
+      ],
+      "sources": [
+       { "type": "texas_dshs_trauma_facilities", "access": "public", "as_of": "2025-12-23", "ref": "https://www.dshs.texas.gov/dshs-ems-trauma-systems/trauma-system-development/texas-trauma-facilities" }
+      ]
+    },
+            {
+      "hospital_id": "tx_texoma_med_denison",
+      "name": "Texoma Medical Center",
+      "city": "Denison",
+      "ems_agency": "Texas",
+      "trauma_level": 3,
+      "trauma_rotation": null,
+      "location": { "lat": 33.70995090564714,  "lon": -96.58521205252795 },
+      "capabilities": [
+        "er_24_7",
+        "general_surgery",
+        "orthopedics",
+        "obstetrics"
+      ],
+      "sources": [
+       { "type": "texas_dshs_trauma_facilities", "access": "public", "as_of": "2025-12-23", "ref": "https://www.dshs.texas.gov/dshs-ems-trauma-systems/trauma-system-development/texas-trauma-facilities" }
+      ]
+    },
+            {
+      "hospital_id": "tx_united_regional_wichita_falls",
+      "name": "United Regional Health Care",
+      "city": "Wichita Falls",
+      "ems_agency": "Texas",
+      "trauma_level": 2,
+      "trauma_rotation": null,
+      "location": { "lat": 33.9021862895751,  "lon": -98.50118066204008 },
+      "capabilities": [
+        "er_24_7",
+        "facial_trauma",
+        "general_surgery",
+        "hand_surgery",
+        "neurosurgery",
+        "orthopedics",
+        "trauma_surgery",
+        "cardiothoracic",
+        "vascular",
+        "plastic_surgery",
+        "obstetrics"
+      ],
+      "sources": [
+       { "type": "texas_dshs_trauma_facilities", "access": "public", "as_of": "2025-12-23", "ref": "https://www.dshs.texas.gov/dshs-ems-trauma-systems/trauma-system-development/texas-trauma-facilities" }
+      ]
+    },
+            {
+      "hospital_id": "tx_nw_texas_health_amarillo",
+      "name": "Northwest Texas Healthcare System",
+      "city": "Amarillo",
+      "ems_agency": "Texas",
+      "trauma_level": 3,
+      "trauma_rotation": null,
+      "location": { "lat": 35.20011608429299,  "lon": -101.92014618895902 },
+      "capabilities": [
+        "er_24_7",
+        "general_surgery",
+        "orthopedics",
+        "obstetrics"
+      ],
+      "sources": [
+       { "type": "texas_dshs_trauma_facilities", "access": "public", "as_of": "2025-12-23", "ref": "https://www.dshs.texas.gov/dshs-ems-trauma-systems/trauma-system-development/texas-trauma-facilities" }
+      ]
+    },
+            {
+      "hospital_id": "tx_covenant_health_lubbock",
+      "name": "Covenant Health System",
+      "city": "Lubbock",
+      "ems_agency": "Texas",
+      "trauma_level": 2,
+      "trauma_rotation": null,
+      "location": { "lat": 33.5043799219245,  "lon": -101.9247921874139 },
+      "capabilities": [
+        "er_24_7",
+        "facial_trauma",
+        "general_surgery",
+        "hand_surgery",
+        "neurosurgery",
+        "orthopedics",
+        "trauma_surgery",
+        "cardiothoracic",
+        "vascular",
+        "acetabular_surgery",
+        "plastic_surgery",
+        "obstetrics",
+        "pediatric"
+      ],
+      "sources": [
+       { "type": "texas_dshs_trauma_facilities", "access": "public", "as_of": "2025-12-23", "ref": "https://www.dshs.texas.gov/dshs-ems-trauma-systems/trauma-system-development/texas-trauma-facilities" }
+      ]
+    },
+            {
+      "hospital_id": "tx_medical_city_mckinney",
+      "name": "Medical City McKinney",
+      "city": "McKinney",
+      "ems_agency": "Medical City",
+      "trauma_level": 2,
+      "trauma_rotation": null,
+      "location": { "lat": 33.160533775729775,  "lon": -96.6370836178984 },
+      "capabilities": [
+        "er_24_7",
+        "facial_trauma",
+        "general_surgery",
+        "hand_surgery",
+        "neurosurgery",
+        "orthopedics",
+        "trauma_surgery",
+        "cardiothoracic",
+        "vascular",
+        "acetabular_surgery",
+        "plastic_surgery",
+        "obstetrics"
+      ],
+      "sources": [
+       { "type": "texas_dshs_trauma_facilities", "access": "public", "as_of": "2025-12-23", "ref": "https://www.dshs.texas.gov/dshs-ems-trauma-systems/trauma-system-development/texas-trauma-facilities" }
+      ]
+    },
+            {
+      "hospital_id": "tx_medical_city_denton",
+      "name": "Medical City Denton",
+      "city": "Denton",
+      "ems_agency": "Medical City",
+      "trauma_level": 2,
+      "trauma_rotation": null,
+      "location": { "lat": 33.17805330926598,  "lon": -97.09121700440477 },
+      "capabilities": [
+        "er_24_7",
+        "facial_trauma",
+        "general_surgery",
+        "hand_surgery",
+        "neurosurgery",
+        "orthopedics",
+        "trauma_surgery",
+        "cardiothoracic",
+        "vascular",
+        "acetabular_surgery",
+        "plastic_surgery",
+        "obstetrics"
+      ],
+      "sources": [
+       { "type": "texas_dshs_trauma_facilities", "access": "public", "as_of": "2025-12-23", "ref": "https://www.dshs.texas.gov/dshs-ems-trauma-systems/trauma-system-development/texas-trauma-facilities" }
+      ]
+    },
+            {
+      "hospital_id": "tx_childrens_med_dallas",
+      "name": "Children's Medical Center Dallas",
+      "city": "Dallas",
+      "ems_agency": "Texas",
+      "trauma_level": 1,
+      "trauma_rotation": null,
+      "location": { "lat": 32.80957392042986,  "lon": -96.83680111791564 },
+      "capabilities": [
+        "er_24_7",
+        "facial_trauma",
+        "general_surgery",
+        "hand_surgery",
+        "neurosurgery",
+        "orthopedics",
+        "trauma_surgery",
+        "cardiothoracic",
+        "vascular",
+        "acetabular_surgery",
+        "plastic_surgery",
+        "obstetrics",
+        "pediatric"
+      ],
+      "sources": [
+       { "type": "texas_dshs_trauma_facilities", "access": "public", "as_of": "2025-12-23", "ref": "https://www.dshs.texas.gov/dshs-ems-trauma-systems/trauma-system-development/texas-trauma-facilities" }
+      ]
+    }
+  ]
+}

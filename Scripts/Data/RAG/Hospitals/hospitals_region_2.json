@@ -1,0 +1,283 @@
+{
+  "region": 2,
+  "state": "OK",
+  "description": "Oklahoma Trauma Region 2",
+  "hospitals": [
+        {
+      "hospital_id": "ok_region2_sjmc_jane_phillips",
+      "name": "Ascension St John Jane Phillips",
+      "city": "Bartlesville",
+      "ems_agency": "Jane Phillips",
+      "trauma_level": 3,
+      "trauma_rotation": null,
+      "location": { "lat": 36.751953442705904,  "lon": -95.93962944470918 },
+      "capabilities": [
+        "er_24_7",
+        "general_surgery",
+        "orthopedics",
+        "obstetrics"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+            {
+      "hospital_id": "ok_region2_sjmc_nowata",
+      "name": "Ascension St John Nowata",
+      "city": "Nowata",
+      "ems_agency": "Ascension",
+      "trauma_level": 4,
+      "trauma_rotation": null,
+      "location": { "lat": 36.69677642706985,  "lon": -95.63018396005477 },
+      "capabilities": [
+        "er_24_7"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+            {
+      "hospital_id": "ok_region2_claremore_indian",
+      "name": "Claremore Indian Hospital",
+      "city": "Claremore",
+      "ems_agency": "Claremore",
+      "trauma_level": null,
+      "trauma_rotation": null,
+      "location": { "lat": 36.31662856915072,  "lon": -95.62916870240382 },
+      "capabilities": [
+        "er_24_7",
+        "general_surgery",
+        "obstetrics"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+            {
+      "hospital_id": "ok_region2_cleveland_area",
+      "name": "Cleveland Area Hospital",
+      "city": "Cleveland",
+      "ems_agency": "Cleveland",
+      "trauma_level": 4,
+      "trauma_rotation": null,
+      "location": { "lat": 36.3093237483848,  "lon": -96.48135607356858 },
+      "capabilities": [
+        "er_24_7"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+            {
+      "hospital_id": "ok_region2_hillcrest_claremore",
+      "name": "Hillcrest Hospital Claremore",
+      "city": "Claremore",
+      "ems_agency": "Hillcrest",
+      "trauma_level": 4,
+      "trauma_rotation": null,
+      "location": { "lat": 36.32264679998004,  "lon": -95.60463071774615 },
+      "capabilities": [
+        "er_24_7",
+        "general_surgery",
+        "orthopedics",
+        "obstetrics"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+            {
+      "hospital_id": "ok_region2_hillcrest_cushing",
+      "name": "Hillcrest Hospital Cushing",
+      "city": "Cushing",
+      "ems_agency": "Hillcrest",
+      "trauma_level": 4,
+      "trauma_rotation": null,
+      "location": { "lat": 35.97878215510745,  "lon": -96.75768131591485 },
+      "capabilities": [
+        "er_24_7"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+            {
+      "hospital_id": "ok_region2_hillcrest_pryor",
+      "name": "Hillcrest Hospital Pryor",
+      "city": "Pryor",
+      "ems_agency": "Hillcrest",
+      "trauma_level": 4,
+      "trauma_rotation": null,
+      "location": { "lat": 36.30844397554641,  "lon": -95.3048977907609 },
+      "capabilities": [
+        "er_24_7",
+        "orthopedics"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+            {
+      "hospital_id": "ok_region2_integris_grove",
+      "name": "INTEGRIS Grove Hospital",
+      "city": "Grove",
+      "ems_agency": "INTEGRIS",
+      "trauma_level": 4,
+      "trauma_rotation": null,
+      "location": { "lat": 36.58226672392019,  "lon": -94.75809726006094 },
+      "capabilities": [
+        "er_24_7",
+        "general_surgery",
+        "orthopedics",
+        "obstetrics"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+            {
+      "hospital_id": "ok_region2_integris_ponca_city",
+      "name": "INTEGRIS Health Ponca City",
+      "city": "Ponca City",
+      "ems_agency": "INTEGRIS",
+      "trauma_level": 4,
+      "trauma_rotation": null,
+      "location": { "lat": 36.724878360443846,  "lon": -97.06845668888893 },
+      "capabilities": [
+        "er_24_7",
+        "general_surgery",
+        "orthopedics",
+        "obstetrics"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+            {
+      "hospital_id": "ok_region2_integris_miami",
+      "name": "INTEGRIS Miami Hospital",
+      "city": "Miami",
+      "ems_agency": "INTEGRIS",
+      "trauma_level": 4,
+      "trauma_rotation": null,
+      "location": { "lat": 36.87300613039292,  "lon": -94.88033697538792 },
+      "capabilities": [
+        "er_24_7",
+        "general_surgery",
+        "obstetrics"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+            {
+      "hospital_id": "ok_region2_pawhuska",
+      "name": "Pawhuska Hospital",
+      "city": "Pawhuska",
+      "ems_agency": "Pawhuska",
+      "trauma_level": 4,
+      "trauma_rotation": null,
+      "location": { "lat": 36.673660189055816,  "lon": -96.32553551957697 },
+      "capabilities": [
+        "er_24_7"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+            {
+      "hospital_id": "ok_region2_fairfax",
+      "name": "Rural Wellness Fairfax Hospital",
+      "city": "Fairfax",
+      "ems_agency": "Rural Wellness",
+      "trauma_level": 4,
+      "trauma_rotation": null,
+      "location": { "lat": 36.56344146785909,  "lon": -96.70695516006195 },
+      "capabilities": [
+        "er_24_7"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+            {
+      "hospital_id": "ok_region2_sfh_vinita",
+      "name": "Saint Francis Hospital Vinita",
+      "city": "Vinita",
+      "ems_agency": "Saint Francis",
+      "trauma_level": 4,
+      "trauma_rotation": null,
+      "location": { "lat": 36.654193666524215,  "lon": -95.15632193307104 },
+      "capabilities": [
+        "er_24_7"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+            {
+      "hospital_id": "ok_region2_stillwater_blackwell",
+      "name": "Stillwater Medical Blackwell",
+      "city": "Blackwell",
+      "ems_agency": "Stillwater",
+      "trauma_level": 4,
+      "trauma_rotation": null,
+      "location": { "lat": 36.79811716841514,  "lon": -97.30002453491291 },
+      "capabilities": [
+        "er_24_7"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+            {
+      "hospital_id": "ok_region2_stillwater_med",
+      "name": "Stillwater Medical Center",
+      "city": "Stillwater",
+      "ems_agency": "Stillwater",
+      "trauma_level": 3,
+      "trauma_rotation": null,
+      "location": { "lat": 36.115273017515825,  "lon": -97.07511373125024 },
+      "capabilities": [
+        "er_24_7",
+        "general_surgery",
+        "orthopedics",
+        "obstetrics"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+            {
+      "hospital_id": "ok_region2_stillwater_perry",
+      "name": "Stillwater Medical Perry",
+      "city": "Perry",
+      "ems_agency": "Stillwater",
+      "trauma_level": 4,
+      "trauma_rotation": null,
+      "location": { "lat": 36.28859510701754,  "lon": -97.29945930360309 },
+      "capabilities": [
+        "er_24_7"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    }
+  ]
+}

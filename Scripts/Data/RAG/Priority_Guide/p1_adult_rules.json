@@ -1,0 +1,478 @@
+[
+  {
+    "rule_id": "P1_ADULT_HEMO_SBP_LT_90_OR_TACHY_AFTER_2L",
+    "priority": "P1",
+    "priority_rank": 1,
+    "population": "adult",
+    "category": "Respiratory/Hemodynamic Instability",
+    "criteria_text": "SBP consistently <90 or persistent tachycardia following 2 L crystalloid",
+    "tags": ["vital_signs"],
+
+    "severity": "high",
+    "frequency_weight": 1,
+
+    "minimum_hospital_capability_requirement":"General Surgery",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 4, "section": "Priority One Adult" }
+  },
+  {
+    "rule_id": "P1_ADULT_RESP_RATE_LT_10_OR_GT_29",
+    "priority": "P1",
+    "priority_rank": 1,
+    "population": "adult",
+    "category": "Respiratory/Hemodynamic Instability",
+    "criteria_text": "Respiratory distress with rate <10 or >29",
+    "tags": ["vital_signs"],
+
+    "severity": "high",
+    "frequency_weight": 1,
+
+    "minimum_hospital_capability_requirement":"General Surgery",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 4, "section": "Priority One Adult" }
+  },
+  {
+    "rule_id": "P1_ADULT_MULTI_2PLUS_BODY_REGIONS",
+    "priority": "P1",
+    "priority_rank": 1,
+    "population": "adult",
+    "category": "Multi-System",
+    "criteria_text": "Significant injury to 2 or more body regions",
+    "tags": ["multisystem_injury"],
+
+    "severity": "critical",
+    "frequency_weight": 5,
+
+    "minimum_hospital_capability_requirement":"Trauma Surgery",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 4, "section": "Priority One Adult" }
+  },
+      {
+    "rule_id": "P1_ADULT_MULTI_BURNS_WITH_SIGNIFICANT_INJURY",
+    "priority": "P1",
+    "priority_rank": 1,
+    "population": "adult",
+    "category": "Multi-System",
+    "criteria_text": "Burns associated with significant injuries",
+    "tags": ["multisystem_injury", "burns"],
+
+    "severity": "critical",
+    "frequency_weight": 3,
+
+    "minimum_hospital_capability_requirement":"Trauma Surgery",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 4, "section": "Priority One Adult" }
+  },
+  {
+    "rule_id": "P1_ADULT_PEN_PROXIMAL_OR_TORSO_HEAD_NECK",
+    "priority": "P1",
+    "priority_rank": 1,
+    "population": "adult",
+    "category": "Penetrating Injury",
+    "criteria_text": "Penetrating Injuries to the Head, neck, chest/abdomen or extremities proximal to elbow and knee",
+    "tags": ["penetrating_injury"],
+
+    "severity": "critical",
+    "frequency_weight": 5,
+
+    "minimum_hospital_capability_requirement":"Trauma Surgery",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 4, "section": "Priority One Adult" }
+  },
+  {
+    "rule_id": "P1_ADULT_SPINE_FX_WITH_NEURO_DEFICIT",
+    "priority": "P1",
+    "priority_rank": 1,
+    "population": "adult",
+    "category": "Spinal",
+    "criteria_text": "Suspected or diagnosed fracture with neurological deficit",
+    "tags": ["neuro"],
+
+    "severity": "critical",
+    "frequency_weight": 4,
+
+    "minimum_hospital_capability_requirement":"Neurosurgery",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 4, "section": "Priority One Adult" }
+  },
+  {
+    "rule_id": "P1_ADULT_THOR_MAJOR_CHEST_OR_PULM_WITH_COMPROMISE",
+    "priority": "P1",
+    "priority_rank": 1,
+    "population": "adult",
+    "category": "Thoracic",
+    "criteria_text": "Major chest wall or pulmonary injury with respiratory compromise ",
+    "tags": ["thoracic"],
+
+    "severity": "critical",
+    "frequency_weight": 2,
+
+    "minimum_hospital_capability_requirement":"Cardiothoracic",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 4, "section": "Priority One Adult" }
+  },
+  {
+    "rule_id": "P1_ADULT_THOR_WIDE_MEDIASTINUM_GREAT_VESSEL_OR_AIRWAY_OR_ESOPH",
+    "priority": "P1",
+    "priority_rank": 1,
+    "population": "adult",
+    "category": "Thoracic",
+    "criteria_text": "Wide mediastinum or suspected great vessel, tracheobronchial, or esophageal injury ",
+    "tags": ["thoracic", "vascular"],
+
+    "severity": "high",
+    "frequency_weight": 1,
+
+    "minimum_hospital_capability_requirement":"Cardiothoracic",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 4, "section": "Priority One Adult" }
+  },
+  {
+    "rule_id": "P1_ADULT_THOR_CARDIAC_INJURY_OR_TAMPONADE",
+    "priority": "P1",
+    "priority_rank": 1,
+    "population": "adult",
+    "category": "Thoracic",
+    "criteria_text": "Cardiac injury (blunt or penetrating) including tamponade",
+    "tags": ["thoracic", "vascular"],
+
+    "severity": "high",
+    "frequency_weight": 1,
+
+    "minimum_hospital_capability_requirement":"Cardiothoracic",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 4, "section": "Priority One Adult" }
+  },
+  {
+    "rule_id": "P1_ADULT_ABDPEL_UNSTABLE_WITH_EVIDENCE_TRAUMA",
+    "priority": "P1",
+    "priority_rank": 1,
+    "population": "adult",
+    "category": "Abdominal/Pelvic",
+    "criteria_text": "Hemodynamically unstable plus evidence of abdominal or pelvic trauma ",
+    "tags": ["abdominal", "vascular"],
+
+    "severity": "high",
+    "frequency_weight": 1,
+
+    "minimum_hospital_capability_requirement":"Trauma Surgery",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 5, "section": "Priority One Adult" }
+  },
+  {
+    "rule_id": "P1_ADULT_ABDPEL_RUPTURED_HOLLOW_VISCUS",
+    "priority": "P1",
+    "priority_rank": 1,
+    "population": "adult",
+    "category": "Abdominal/Pelvic",
+    "criteria_text": "Ruptured hollow viscous",
+    "tags": ["abdominal"],
+
+    "severity": "high",
+    "frequency_weight": 1,
+
+    "minimum_hospital_capability_requirement":"Vascular",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 5, "section": "Priority One Adult" }
+  },
+  {
+    "rule_id": "P1_ADULT_ABDPEL_PELVIC_FX_WITH_SHOCK_OR_HEMORRHAGE",
+    "priority": "P1",
+    "priority_rank": 1,
+    "population": "adult",
+    "category": "Abdominal/Pelvic",
+    "criteria_text": "Pelvic fracture plus shock or other evidence of continuing hemorrhage",
+    "tags": ["abdominal", "vascular"],
+
+    "severity": "high",
+    "frequency_weight": 2,
+
+    "minimum_hospital_capability_requirement":"Trauma Surgery",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 5, "section": "Priority One Adult" }
+  },
+  {
+    "rule_id": "P1_ADULT_ABDPEL_OPEN_OR_UNSTABLE_PELVIC_RING",
+    "priority": "P1",
+    "priority_rank": 1,
+    "population": "adult",
+    "category": "Abdominal/Pelvic",
+    "criteria_text": "Open pelvic fracture or unstable pelvic ring disruption",
+    "tags": ["abdominal", "skeletal"],
+
+    "severity": "high",
+    "frequency_weight": 2,
+
+    "minimum_hospital_capability_requirement":"Orthopedics",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 5, "section": "Priority One Adult" }
+  },
+  {
+    "rule_id": "P1_ADULT_ABDPEL_RIGID_TENDER_OR_DISTENDED",
+    "priority": "P1",
+    "priority_rank": 1,
+    "population": "adult",
+    "category": "Abdominal/Pelvic",
+    "criteria_text": "Rigid tender and/or distended abdomen",
+    "tags": ["abdominal"],
+
+    "severity": "high",
+    "frequency_weight": 2,
+
+    "minimum_hospital_capability_requirement":"Vascular",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 5, "section": "Priority One Adult" }
+  },
+  {
+    "rule_id": "P1_ADULT_CNS_GCS_LE_10_OR_DROP_2",
+    "priority": "P1",
+    "priority_rank": 1,
+    "population": "adult",
+    "category": "Central Nervous System",
+    "criteria_text": "GCS ≤10 or deterioration of 2 or more points ",
+    "tags": ["neuro"],
+
+    "severity": "critical",
+    "frequency_weight": 4,
+
+    "minimum_hospital_capability_requirement":"Neurosurgery",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 5, "section": "Priority One Adult" }
+  },
+  {
+    "rule_id": "P1_ADULT_CNS_OPEN_OR_PENETRATING_HEAD_NECK_OR_DEPRESSED_SKULL",
+    "priority": "P1",
+    "priority_rank": 1,
+    "population": "adult",
+    "category": "Central Nervous System",
+    "criteria_text": "Penetrating/open head, neck injury, or depressed skull fracture",
+    "tags": ["neuro", "penetrating_injury"],
+
+    "severity": "critical",
+    "frequency_weight": 5,
+
+    "minimum_hospital_capability_requirement":"Trauma Surgery",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 5, "section": "Priority One Adult" }
+  },
+  {
+    "rule_id": "P1_ADULT_CNS_NEURO_DEFICITS_LATERALIZING",
+    "priority": "P1",
+    "priority_rank": 1,
+    "population": "adult",
+    "category": "Central Nervous System",
+    "criteria_text": "Neurological deficits/lateralizing signs",
+    "tags": ["neuro"],
+
+    "severity": "high",
+    "frequency_weight": 4,
+
+    "minimum_hospital_capability_requirement":"Neurosurgery",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 5, "section": "Priority One Adult" }
+  },
+  {
+    "rule_id": "P1_ADULT_CNS_CSF_LEAK",
+    "priority": "P1",
+    "priority_rank": 1,
+    "population": "adult",
+    "category": "Central Nervous System",
+    "criteria_text": "CSF Leak",
+    "tags": ["neuro"],
+
+    "severity": "critical",
+    "frequency_weight": 2,
+
+    "minimum_hospital_capability_requirement":"Neurosurgery",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 5, "section": "Priority One Adult" }
+  },
+  {
+    "rule_id": "P1_ADULT_MSK_FX_OR_DISLOCATION_WITH_LOSS_DISTAL_PULSES",
+    "priority": "P1",
+    "priority_rank": 1,
+    "population": "adult",
+    "category": "Skeletal",
+    "criteria_text": "Fracture/dislocation with loss of distal pulses",
+    "tags": ["skeletal", "vascular"],
+
+    "severity": "critical",
+    "frequency_weight": 2,
+
+    "minimum_hospital_capability_requirement":"Orthopedics",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 5, "section": "Priority One Adult" }
+  },
+  {
+    "rule_id": "P1_ADULT_MSK_AMPUTATION_PROXIMAL_WRIST_OR_ANKLE",
+    "priority": "P1",
+    "priority_rank": 1,
+    "population": "adult",
+    "category": "Skeletal",
+    "criteria_text": "Amputation of extremity proximal to wrist or ankle",
+    "tags": ["skeletal", "vascular"],
+
+    "severity": "critical",
+    "frequency_weight": 2,
+
+    "minimum_hospital_capability_requirement":"Trauma Surgery",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 5, "section": "Priority One Adult" }
+  },
+  {
+    "rule_id": "P1_ADULT_MSK_2PLUS_LONG_BONE_FX_SITES",
+    "priority": "P1",
+    "priority_rank": 1,
+    "population": "adult",
+    "category": "Skeletal",
+    "criteria_text": "Two or more long bone fracture sites",
+    "tags": ["skeletal"],
+
+    "severity": "high",
+    "frequency_weight": 2,
+
+    "minimum_hospital_capability_requirement":"Orthopedics",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 5, "section": "Priority One Adult" }
+  },
+  {
+    "rule_id": "P1_ADULT_MSK_MAJOR_VASCULAR_INJURY_OR_LOSS_DISTAL_PULSES",
+    "priority": "P1",
+    "priority_rank": 1,
+    "population": "adult",
+    "category": "Skeletal",
+    "criteria_text": "Major vascular injuries documented by arteriogram or loss of distal pulses",
+    "tags": ["vascular", "skeletal"],
+
+    "severity": "high",
+    "frequency_weight": 1,
+
+    "minimum_hospital_capability_requirement":"Vascular",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 5, "section": "Priority One Adult" }
+  },
+  {
+    "rule_id": "P1_ADULT_MSK_CRUSH_OR_PROLONGED_EXTREMITY_ISCHEMIA",
+    "priority": "P1",
+    "priority_rank": 1,
+    "population": "adult",
+    "category": "Skeletal",
+    "criteria_text": "Crush Injury or prolonged extremity ischemia",
+    "tags": ["skeletal", "vascular"],
+
+    "severity": "high",
+    "frequency_weight": 2,
+
+    "minimum_hospital_capability_requirement":"Orthopedics",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 5, "section": "Priority One Adult" }
+  },
+  {
+    "rule_id": "P1_ADULT_MSK_COMPARTMENT_SYNDROME",
+    "priority": "P1",
+    "priority_rank": 1,
+    "population": "adult",
+    "category": "Skeletal",
+    "criteria_text": "Compartment syndrome",
+    "tags": ["skeletal", "vascular"],
+
+    "severity": "high",
+    "frequency_weight": 3,
+
+    "minimum_hospital_capability_requirement":"Orthopedics",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 5, "section": "Priority One Adult" }
+  },
+  {
+    "rule_id": "P1_ADULT_DECLINE_NEEDS_MECHANICAL_VENTILATION",
+    "priority": "P1",
+    "priority_rank": 1,
+    "population": "adult",
+    "category": "Clinical Deterioration",
+    "criteria_text": "Needs mechanical ventilation",
+    "tags": ["medical"],
+
+    "severity": "critical",
+    "frequency_weight": 5,
+
+    "minimum_hospital_capability_requirement":"General Surgery",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 5, "section": "Priority One Adult" }
+  },
+  {
+    "rule_id": "P1_ADULT_DECLINE_SEPSIS",
+    "priority": "P1",
+    "priority_rank": 1,
+    "population": "adult",
+    "category": "Clinical Deterioration",
+    "criteria_text": "Sepsis",
+    "tags": ["medical"],
+
+    "severity": "high",
+    "frequency_weight": 1,
+
+    "minimum_hospital_capability_requirement":"General Surgery",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 5, "section": "Priority One Adult" }
+  },
+  {
+    "rule_id": "P1_ADULT_DECLINE_ORGAN_SYSTEM_FAILURE",
+    "priority": "P1",
+    "priority_rank": 1,
+    "population": "adult",
+    "category": "Clinical Deterioration",
+    "criteria_text": "Single or multiple organ system failure (deterioration in CNS, cardiac, pulmonary, hepatic, renal, or coagulation systems)",
+    "tags": ["medical"],
+
+    "severity": "high",
+    "frequency_weight": 1,
+
+    "minimum_hospital_capability_requirement":"General Surgery",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 5, "section": "Priority One Adult" }
+  },
+  {
+    "rule_id": "P1_ADULT_DECLINE_MAJOR_TISSUE_NECROSIS",
+    "priority": "P1",
+    "priority_rank": 1,
+    "population": "adult",
+    "category": "Clinical Deterioration",
+    "criteria_text": "Major tissue necrosis",
+    "tags": ["medical"],
+
+    "severity": "high",
+    "frequency_weight": 1,
+
+    "minimum_hospital_capability_requirement":"General Surgery",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 5, "section": "Priority One Adult" }
+  }
+]

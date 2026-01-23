@@ -1,0 +1,323 @@
+{
+  "region": 1,
+  "state": "OK",
+  "description": "Oklahoma Trauma Region 1",
+  "hospitals": [
+        {
+      "hospital_id": "ok_region1_beaver_county",
+      "name": "Beaver County Memorial Hospital",
+      "city": "Beaver",
+      "ems_agency": "Beaver County",
+      "trauma_level": 4,
+      "trauma_rotation": null,
+      "location": { "lat": 36.81105213206268, "lon": -100.51626637539128 },
+      "capabilities": [
+        "er_24_7"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+            {
+      "hospital_id": "ok_region1_cimarron_memorial",
+      "name": "Cimarron Memorial Hospital",
+      "city": "Boise City",
+      "ems_agency": "Cimarron",
+      "trauma_level": 4,
+      "trauma_rotation": null,
+      "location": { "lat": 36.72903864317494, "lon": -102.51800439073837 },
+      "capabilities": [
+        "er_24_7"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+            {
+      "hospital_id": "ok_region1_clinton_regional",
+      "name": "Clinton Regional Hospital",
+      "city": "Clinton",
+      "ems_agency": "Clinton",
+      "trauma_level": 4,
+      "trauma_rotation": null,
+      "location": { "lat": 35.51475799681885, "lon": -98.99780661778888 },
+      "capabilities": [
+        "er_24_7"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+            {
+      "hospital_id": "ok_region1_cordell_memorial",
+      "name": "Cordell Memorial Hospital",
+      "city": "New Cordell",
+      "ems_agency": "Cordell",
+      "trauma_level": 4,
+      "trauma_rotation": null,
+      "location": { "lat": 35.30316143430136, "lon": -98.9885348601286 },
+      "capabilities": [
+        "er_24_7"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+            {
+      "hospital_id": "ok_region1_fairview_medical",
+      "name": "Fairview Regional Medical Center",
+      "city": "Fairview",
+      "ems_agency": "Fairview",
+      "trauma_level": 4,
+      "trauma_rotation": null,
+      "location": { "lat": 36.27625080396554, "lon": -98.47452516007728 },
+      "capabilities": [
+        "er_24_7"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+            {
+      "hospital_id": "ok_region1_great_plains_regional",
+      "name": "Great Plains Regional Medical Center",
+      "city": "Elk City",
+      "ems_agency": "Great Plains",
+      "trauma_level": 4,
+      "trauma_rotation": null,
+      "location": { "lat": 35.41403870598162, "lon": -99.42632450615073 },
+      "capabilities": [
+        "er_24_7",
+        "general_surgery",
+        "orthopedics",
+        "obstetrics"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+            {
+      "hospital_id": "ok_region1_harper_county",
+      "name": "Harper County Community Hospital",
+      "city": "Buffalo",
+      "ems_agency": "Harper County",
+      "trauma_level": 4,
+      "trauma_rotation": null,
+      "location": { "lat": 36.840716076680074, "lon": -99.63061953306097 },
+      "capabilities": [
+        "er_24_7"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+            {
+      "hospital_id": "ok_region1_integris_bass",
+      "name": "INTEGRIS Bass Baptist Health Center",
+      "city": "Enid",
+      "ems_agency": "INTEGRIS",
+      "trauma_level": 3,
+      "trauma_rotation": null,
+      "location": { "lat": 36.390402759813405, "lon": -97.88768038499275 },
+      "capabilities": [
+        "er_24_7",
+        "general_surgery",
+        "orthopedics",
+        "obstetrics"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+            {
+      "hospital_id": "ok_region1_integris_woodward",
+      "name": "INTEGRIS Health Woodward",
+      "city": "Woodward",
+      "ems_agency": "INTEGRIS",
+      "trauma_level": 4,
+      "trauma_rotation": null,
+      "location": { "lat": 36.43766116898863, "lon": -99.40008899613841 },
+      "capabilities": [
+        "er_24_7",
+        "general_surgery",
+        "obstetrics"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+            {
+      "hospital_id": "ok_region1_texas_county_memorial",
+      "name": "Memorial Hospital of Texas County",
+      "city": "Guymon",
+      "ems_agency": "Texas County",
+      "trauma_level": 4,
+      "trauma_rotation": null,
+      "location": { "lat": 36.6915179214959, "lon": -101.47566084471244 },
+      "capabilities": [
+        "er_24_7"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+            {
+      "hospital_id": "ok_region1_mercy_kingfisher",
+      "name": "Mercy Hospital Kingfisher",
+      "city": "Kingfisher",
+      "ems_agency": "Mercy",
+      "trauma_level": 4,
+      "trauma_rotation": null,
+      "location": { "lat": 35.810377087374796,  "lon": -97.94477763126636 },
+      "capabilities": [
+        "er_24_7"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+            {
+      "hospital_id": "ok_region1_mercy_watonga",
+      "name": "Mercy Hospital Watonga",
+      "city": "Watonga",
+      "ems_agency": "Mercy",
+      "trauma_level": 4,
+      "trauma_rotation": null,
+      "location": { "lat": 35.84967032486048,  "lon": -98.41864114845656 },
+      "capabilities": [
+        "er_24_7"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+            {
+      "hospital_id": "ok_region1_newman_memorial",
+      "name": "Newman Memorial Hospital",
+      "city": "Newman",
+      "ems_agency": "Newman",
+      "trauma_level": 4,
+      "trauma_rotation": null,
+      "location": { "lat": 36.267785975376896,  "lon": -99.88211627542042 },
+      "capabilities": [
+        "er_24_7"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+            {
+      "hospital_id": "ok_region1_okeene_municipal",
+      "name": "Okeene Municipal Hospital",
+      "city": "Okeene",
+      "ems_agency": "Okeene",
+      "trauma_level": 4,
+      "trauma_rotation": null,
+      "location": { "lat": 36.11667394652001,  "lon": -98.31526341775715 },
+      "capabilities": [
+        "er_24_7"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+            {
+      "hospital_id": "ok_region1_roger_mills",
+      "name": "Roger Mills Memorial Hospital",
+      "city": "Cheyenne",
+      "ems_agency": "Roger Mills",
+      "trauma_level": 4,
+      "trauma_rotation": null,
+      "location": { "lat": 35.60972880477485,  "lon": -99.67142277360558 },
+      "capabilities": [
+        "er_24_7"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+            {
+      "hospital_id": "ok_region1_seiling_municipal",
+      "name": "Seiling Municipal Hospital",
+      "city": "Seiling",
+      "ems_agency": "Seiling",
+      "trauma_level": 4,
+      "trauma_rotation": null,
+      "location": { "lat": 36.15489917623873,  "lon": -98.92319951960476 },
+      "capabilities": [
+        "er_24_7"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+            {
+      "hospital_id": "ok_region1_share_medical",
+      "name": "Share Medical Center",
+      "city": "Alva",
+      "ems_agency": "Share",
+      "trauma_level": 4,
+      "trauma_rotation": null,
+      "location": { "lat": 36.78715649498194,  "lon": -98.67096787374378 },
+      "capabilities": [
+        "er_24_7"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+            {
+      "hospital_id": "ok_region1_st_marys",
+      "name": "St Mary's Regional Medical Center",
+      "city": "Enid",
+      "ems_agency": "St Mary",
+      "trauma_level": 3,
+      "trauma_rotation": null,
+      "location": { "lat": 36.39478846784158,  "lon": -97.8710154028241 },
+      "capabilities": [
+        "er_24_7",
+        "general_surgery",
+        "orthopedics",
+        "obstetrics"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    },
+            {
+      "hospital_id": "ok_region1_weatherford_regional",
+      "name": "Weatherford Regional Hospital",
+      "city": "Weatherford",
+      "ems_agency": "Weatherford",
+      "trauma_level": 4,
+      "trauma_rotation": null,
+      "location": { "lat": 35.53951965847617,  "lon": -98.66221388895195 },
+      "capabilities": [
+        "er_24_7",
+        "obstetrics"
+      ],
+      "sources": [
+        { "type": "strategic_plan_pdf", "page": 17 },
+        { "type": "emresource", "access": "restricted" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,223 @@
+[
+  {
+    "rule_id": "P3_PED_PTS_9_TO_12",
+    "priority": "P3",
+    "priority_rank": 3,
+    "population": "pediatric",
+    "category": "Pediatric Trauma Score (PTS)",
+    "criteria_text": "PTS Score 9-12",
+    "tags": ["vital_signs"],
+
+    "severity": "low",
+    "frequency_weight": 1,
+
+    "minimum_hospital_capability_requirement":"General Surgery",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 13, "section": "Priority Three Pediatric" }
+  },
+    {
+    "rule_id": "P3_PED_CNS_GCS_14_15_WITH_NORMAL_CT",
+    "priority": "P3",
+    "priority_rank": 3,
+    "population": "pediatric",
+    "category": "Head & CNS",
+    "criteria_text": "Head Injury GCS 14–15 plus normal CT brain",
+    "tags": ["neuro"],
+
+    "severity": "high",
+    "frequency_weight": 5,
+
+    "minimum_hospital_capability_requirement":"Neurosurgery",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 13, "section": "Priority Three Pediatric" }
+  },
+    {
+    "rule_id": "P3_PED_MSK_CLOSED_FX_NO_ANGULATION_OR_NVC_COMPROMISE",
+    "priority": "P3",
+    "priority_rank": 3,
+    "population": "pediatric",
+    "category": "Orthopedic",
+    "criteria_text": "Closed fractures without significant angulations, or neurovascular compromise",
+    "tags": ["skeletal"],
+
+    "severity": "high",
+    "frequency_weight": 5,
+
+    "minimum_hospital_capability_requirement":"Orthopedics",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 13, "section": "Priority Three Pediatric" }
+  },
+    {
+    "rule_id": "P3_PED_MSK_PROXIMAL_HUMERUS_FX",
+    "priority": "P3",
+    "priority_rank": 3,
+    "population": "pediatric",
+    "category": "Orthopedic",
+    "criteria_text": "Proximal humerus fractures",
+    "tags": ["skeletal"],
+
+    "severity": "medium",
+    "frequency_weight": 3,
+
+    "minimum_hospital_capability_requirement":"Orthopedics",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 13, "section": "Priority Three Pediatric" }
+  },
+    {
+    "rule_id": "P3_PED_HAND_ANKLE_OR_WRIST_INJURIES",
+    "priority": "P3",
+    "priority_rank": 3,
+    "population": "pediatric",
+    "category": "Orthopedic",
+    "criteria_text": "Ankle/wrist injuries",
+    "tags": ["hand"],
+
+    "severity": "medium",
+    "frequency_weight": 3,
+
+    "minimum_hospital_capability_requirement":"Hand",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 13, "section": "Priority Three Pediatric" }
+  },
+    {
+    "rule_id": "P3_PED_HAND_UNSTABLE_FINGER_JOINTS",
+    "priority": "P3",
+    "priority_rank": 3,
+    "population": "pediatric",
+    "category": "Orthopedic",
+    "criteria_text": "Unstable finger joints",
+    "tags": ["hand"],
+
+    "severity": "medium",
+    "frequency_weight": 2,
+
+    "minimum_hospital_capability_requirement":"Hand",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 13, "section": "Priority Three Pediatric" }
+  },
+    {
+    "rule_id": "P3_PED_MSK_SAME_LEVEL_FALL_WITH_EXTREMITY_OR_HIP_FX",
+    "priority": "P3",
+    "priority_rank": 3,
+    "population": "pediatric",
+    "category": "Orthopedic",
+    "criteria_text": "Same level fall with extremity or hip fracture",
+    "tags": ["skeletal", "mechanism"],
+
+    "severity": "medium",
+    "frequency_weight": 2,
+
+    "minimum_hospital_capability_requirement":"Orthopedics",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 13, "section": "Priority Three Pediatric" }
+  },
+    {
+    "rule_id": "P3_PED_BURN_NOT_MEETING_ABA_REFERRAL_CRITERIA",
+    "priority": "P3",
+    "priority_rank": 3,
+    "population": "pediatric",
+    "category": "Burns",
+    "criteria_text": "Not meeting American Burn Association Burn Unit referral criteria",
+    "tags": ["burns"],
+
+    "severity": "low",
+    "frequency_weight": 1,
+
+    "minimum_hospital_capability_requirement":"Burn",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 13, "section": "Priority Three Pediatric" }
+  },
+    {
+    "rule_id": "P3_PED_COMORBIDITY_AGE_LT_5",
+    "priority": "P3",
+    "priority_rank": 3,
+    "population": "pediatric",
+    "category": "Comorbidity Considerations",
+    "criteria_text": "Age <5",
+    "tags": ["medical"],
+
+    "severity": "high",
+    "frequency_weight": 2,
+
+    "minimum_hospital_capability_requirement":"General Surgery",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 13, "section": "Priority Three Pediatric" }
+  },
+    {
+    "rule_id": "P3_PED_COMORBIDITY_CHRONIC_DISEASE",
+    "priority": "P3",
+    "priority_rank": 3,
+    "population": "pediatric",
+    "category": "Comorbidity Considerations",
+    "criteria_text": "Known cardiac, respiratory or metabolic disease",
+    "tags": ["medical"],
+
+    "severity": "low",
+    "frequency_weight": 1,
+
+    "minimum_hospital_capability_requirement":"General Surgery",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 13, "section": "Priority Three Pediatric" }
+  },
+    {
+    "rule_id": "P3_PED_COMORBIDITY_PREGNANCY_GT_20_WEEKS",
+    "priority": "P3",
+    "priority_rank": 3,
+    "population": "pediatric",
+    "category": "Comorbidity Considerations",
+    "criteria_text": "Pregnancy >20 weeks",
+    "tags": ["obstetric"],
+
+    "severity": "medium",
+    "frequency_weight": 1,
+
+    "minimum_hospital_capability_requirement":"General Surgery",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 13, "section": "Priority Three Pediatric" }
+  },
+    {
+    "rule_id": "P3_PED_COMORBIDITY_IMMUNOSUPPRESSION",
+    "priority": "P3",
+    "priority_rank": 3,
+    "population": "pediatric",
+    "category": "Comorbidity Considerations",
+    "criteria_text": "Immunosuppression",
+    "tags": ["medical"],
+
+    "severity": "medium",
+    "frequency_weight": 1,
+
+    "minimum_hospital_capability_requirement":"General Surgery",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 13, "section": "Priority Three Pediatric" }
+  },
+    {
+    "rule_id": "P3_PED_COMORBIDITY_ANTICOAG_OR_BLEEDING_DISORDER",
+    "priority": "P3",
+    "priority_rank": 3,
+    "population": "pediatric",
+    "category": "Comorbidity Considerations",
+    "criteria_text": "Bleeding disorder or anticoagulants",
+    "tags": ["medical"],
+
+    "severity": "high",
+    "frequency_weight": 1,
+
+    "minimum_hospital_capability_requirement":"General Surgery",
+    "overlay_source": "SME_experience",
+
+    "source": { "doc": "trec-quick-ref-guide1-2016-1.pdf", "page": 13, "section": "Priority Three Pediatric" }
+  }
+]
