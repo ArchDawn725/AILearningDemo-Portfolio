@@ -4,6 +4,8 @@
 
 *Status:* Demo complete, full project is hidden due to being used in real world job training In Active Development
 
+*Demo video:* https://youtu.be/O0fUZKg8l8A
+
 # **⭐ Project Overview**
 
 This project is a Unity-based AI-assisted learning and training platform designed to simulate real-world decision-making scenarios and provide adaptive guidance, structured feedback, and measurable learning outcomes.
