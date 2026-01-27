@@ -1,4 +1,4 @@
-# AI-Powered Training & Learning Platform (2025)
+# AI-Powered Training & Learning Platform (2026)
 
 **Interactive AI Learning System • Unity-Based • Applied LLM Architecture**
 
